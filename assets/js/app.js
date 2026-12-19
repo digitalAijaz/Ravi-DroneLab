@@ -243,18 +243,17 @@
     play();
   }
 
-  /* ---------- footer ---------- */
-  document.getElementById("footer").innerHTML = `
+  /* ---------- footer ---------- */  document.getElementById("footer").innerHTML = `
     <div class="container">
       <div class="footer-grid">
-        <div><h4>${esc(P.name)}</h4><p>${esc(P.designation)}</p><p style="margin:0">${esc(P.address)}</p></div>
+        <div><h4>Prof. Ravi Kumar Gangwar</h4><p>${esc(P.designation)}</p><p style="margin:0">${esc(P.address)}</p></div>
         <div><h4>Drone Lab</h4><ul>${P.emails.map((e) => `<li><a href="mailto:${esc(e)}">${esc(e)}</a></li>`).join("")}</ul></div>
         <div><h4>Profiles</h4><ul>
           <li><a href="${esc(P.links.linkedin)}" target="_blank" rel="noopener">LinkedIn</a></li>
           <li><a href="${esc(P.links.cv_pdf)}" target="_blank" rel="noopener">Curriculum Vitae (PDF)</a></li>
         </ul></div>
       </div>
-      <div class="footer-bottom"><span>© ${new Date().getFullYear()} ${esc(P.name)}</span><span>Department of Electronics Engineering, IIT (ISM) Dhanbad</span></div>
+      <div class="footer-bottom"><span>&copy; ${new Date().getFullYear()} Prof. Ravi Kumar Gangwar</span><span>Website Created by Dr. Mohd Aijaz Siddiqui</span></div>
     </div>`;
 
   /* ---------- lightbox ---------- */
@@ -269,13 +268,12 @@
   });
 
   /* ---------- render this page ---------- */
-  function contact() {
-    return pageHero("Contact", "Contact Us", "Get in touch with the Drone Electronics Laboratory team at IIT (ISM) Dhanbad.") + `
+  function contact() {    return pageHero("Contact", "Contact Us", "Get in touch with the Drone Electronics Laboratory team at IIT (ISM) Dhanbad.") + `
     <section class="section"><div class="container">
       <div class="grid grid-2">
         <div class="card">
-          <p style="margin-bottom:4px;color:var(--brand);font-weight:600;">For collaboration:</p>
-          <h3 style="margin-top:4px;margin-bottom:8px;">Prof. Ravi Kumar Gangwar</h3>
+          <h3 style="margin-top:0;margin-bottom:8px;font-size:1.25rem;font-weight:700;color:var(--ink);">For collaboration:</h3>
+          <h4 style="margin-top:4px;margin-bottom:8px;font-size:1.15rem;font-weight:700;">Prof. Ravi Kumar Gangwar</h4>
           <p style="margin-bottom:8px;color:var(--muted);"><strong>Professor</strong><br>Department of Electronics Engineering<br>Indian Institute of Technology (Indian School of Mines) Dhanbad<br>Dhanbad-826004, Jharkhand, India</p>
           <p style="display:flex;align-items:flex-start;gap:8px;margin:6px 0;">
             <svg style="width:18px;height:18px;flex-shrink:0;margin-top:2px;color:var(--brand);" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
@@ -286,8 +284,8 @@
             <span>Email ID: <a href="mailto:ravi@iitism.ac.in">ravi@iitism.ac.in</a>, <a href="mailto:ravi8331@gmail.com">ravi8331@gmail.com</a></span>
           </p>
 
-          <p style="margin-top:28px;margin-bottom:4px;color:var(--brand);font-weight:600;">For internship opportunities:</p>
-          <h3 style="margin-top:4px;margin-bottom:8px;">Dr. Mohd Aijaz Siddiqui</h3>
+          <h3 style="margin-top:28px;margin-bottom:8px;font-size:1.25rem;font-weight:700;color:var(--ink);">For internship opportunities:</h3>
+          <h4 style="margin-top:4px;margin-bottom:8px;font-size:1.15rem;font-weight:700;">Dr. Mohd Aijaz Siddiqui</h4>
           <p style="margin-bottom:8px;color:var(--muted);"><strong>Project Leader, MeitY SwaYaan Project</strong><br>Department of Electronics Engineering<br>Indian Institute of Technology (Indian School of Mines) Dhanbad<br>Dhanbad-826004, Jharkhand, India</p>
           <p style="display:flex;align-items:flex-start;gap:8px;margin:6px 0;">
             <svg style="width:18px;height:18px;flex-shrink:0;margin-top:2px;color:var(--brand);" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
@@ -299,12 +297,12 @@
           </p>
         </div>
         <div class="card">
-          <h3>Lab Address</h3>
+          <h3 style="margin-top:0;margin-bottom:8px;font-size:1.25rem;font-weight:700;color:var(--ink);">Lab Address</h3>
           <p style="display:flex;align-items:flex-start;gap:8px;margin-bottom:12px;">
             <svg style="width:18px;height:18px;flex-shrink:0;margin-top:2px;color:var(--brand);" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
             <span><strong>Drone Electronics Laboratory</strong><br>Room Number 636, Academic Complex<br>Department of Electronics Engineering<br>Indian Institute of Technology (Indian School of Mines) Dhanbad<br>Dhanbad-826004, Jharkhand, India</span>
           </p>
-          <h3 style="margin-top:24px;margin-bottom:8px;">Direction</h3>
+          <h3 style="margin-top:24px;margin-bottom:8px;font-size:1.25rem;font-weight:700;color:var(--ink);">Direction</h3>
           <div style="margin-top:12px; border-radius:8px; overflow:hidden; border:1px solid var(--line);">
             <iframe title="Drone Electronics Lab Map" width="100%" height="250" style="border:0;" loading="lazy" allowfullscreen src="https://maps.google.com/maps?q=23.811776633949968,86.44058726198027&z=17&output=embed"></iframe>
           </div>
@@ -312,13 +310,3 @@
       </div>
     </div></section>`;
   }
-
-  const VIEWS = {
-    home: [dronelab, slideshowMount],
-    uav: [uav, uavMount], bootcamps: [bootcamps, bootcampsMount], fleet: [fleet, fleetMount], team: [team],
-    contact: [contact],
-  };
-  const [view, mount] = VIEWS[PAGE] || VIEWS.home;
-  document.getElementById("app").innerHTML = view();
-  if (mount) mount();
-})();
