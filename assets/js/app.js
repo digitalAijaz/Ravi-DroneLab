@@ -274,16 +274,17 @@
     <section class="section"><div class="container">
       <div class="grid grid-2">
         <div class="card">
-          <h3>Principal Investigator</h3>
-          <p><strong>Prof. Ravi Kumar Gangwar</strong><br>Department of Electronics Engineering<br>IIT (ISM) Dhanbad, Dhanbad - 826004, Jharkhand, India</p>
-          <p><strong>Emails:</strong><br><a href="mailto:ravi@iitism.ac.in">ravi@iitism.ac.in</a><br><a href="mailto:ravi8331@gmail.com">ravi8331@gmail.com</a></p>
-          <p><strong>Sponsor:</strong> Ministry of Electronics and Information Technology (MeitY)<br><strong>Project:</strong> SwaYaan Programme</p>
+          <h3>Get in Touch</h3>
+          <p><strong>For collaboration:</strong><br>Prof. Ravi Kumar Gangwar<br>Email: <a href="mailto:ravi@iitism.ac.in">ravi@iitism.ac.in</a> / <a href="mailto:ravi8331@gmail.com">ravi8331@gmail.com</a></p>
+          <p style="margin-top:16px;"><strong>For internship opportunities:</strong><br>Dr. Mohd Aijaz Siddiqui<br>Email: <a href="mailto:aijaz@iitism.ac.in">aijaz@iitism.ac.in</a></p>
+          <p style="margin-top:16px;"><strong>Sponsor:</strong> Ministry of Electronics and Information Technology (MeitY)<br><strong>Project:</strong> SwaYaan Programme</p>
         </div>
         <div class="card">
-          <h3>Lab Location & Team</h3>
-          <p>Drone Electronics Laboratory<br>Department of Electronics Engineering<br>Indian Institute of Technology (Indian School of Mines) Dhanbad</p>
-          <p>For queries regarding drone bootcamps, workshops, UAV research collaboration, or student projects, please reach out via email.</p>
-          <p><a href="team.html" class="btn" style="display:inline-block;margin-top:12px;padding:10px 20px;background:var(--brand);color:#fff;border-radius:6px;text-decoration:none;">View Project Team</a></p>
+          <h3>Lab Address & Location</h3>
+          <p><strong>Drone Electronics Laboratory</strong><br>Room Number 636, Academic Complex<br>Department of Electronics Engineering<br>IIT (ISM) Dhanbad, Jharkhand, India - 826004</p>
+          <div style="margin-top:16px; border-radius:8px; overflow:hidden; border:1px solid var(--line);">
+            <iframe title="IIT ISM Dhanbad Map" width="100%" height="220" style="border:0;" loading="lazy" allowfullscreen src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3648.4!2d86.4405!3d23.8143!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x39f6bc97858c70dd%3A0x2694b2ab77f7d!2sIIT%20(ISM)%2C%2520Dhanbad!5e0!3m2!1sen!2sin!4v1700000000000"></iframe>
+          </div>
         </div>
       </div>
     </div></section>`;
