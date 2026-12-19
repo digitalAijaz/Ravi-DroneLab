@@ -16,8 +16,7 @@ OUT = ROOT / "assets" / "js" / "data.js"
 
 # file name, page key, <title> prefix, meta description
 PAGES = [
-    ("index.html", "home", "Drone Electronics Laboratory", "Drone Electronics Laboratory, Department of Electronics Engineering, IIT (ISM) Dhanbad. Set up by Prof. Ravi Kumar Gangwar under the MeitY SwaYaan programme."),
-    ("dronelab.html", "dronelab", "Drone Electronics Lab", "Drone Electronics Laboratory, Department of Electronics Engineering, IIT (ISM) Dhanbad."),
+    ("index.html", "home", "Home", "Drone Electronics Laboratory, Department of Electronics Engineering, IIT (ISM) Dhanbad. Set up by Prof. Ravi Kumar Gangwar under the MeitY SwaYaan programme."),
     ("uav.html", "uav", "UAV Systems", "Drone systems developed by the Drone Electronics Laboratory, IIT (ISM) Dhanbad."),
     ("bootcamps.html", "bootcamps", "Drone Bootcamps & Workshop", "Drone bootcamps and workshops conducted by the Drone Electronics Laboratory, IIT (ISM) Dhanbad."),
     ("fleet.html", "fleet", "Drone Fleet & Facilities", "Drones and equipment of the Drone Electronics Laboratory, IIT (ISM) Dhanbad."),

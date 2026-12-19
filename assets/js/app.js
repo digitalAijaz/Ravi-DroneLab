@@ -61,8 +61,7 @@
 
   /* ---------- navigation ---------- */
   const NAV = [
-    ["home", "Drone Lab"],
-    ["dronelab", "Drone Electronics Lab"],
+    ["home", "Home"],
     ["uav", "UAV Systems"],
     ["bootcamps", "Bootcamps & Workshop"],
     ["fleet", "Fleet & Facilities"],
@@ -271,7 +270,7 @@
 
   /* ---------- render this page ---------- */
   const VIEWS = {
-    home: [dronelab, slideshowMount], dronelab: [dronelab, slideshowMount],
+    home: [dronelab, slideshowMount],
     uav: [uav, uavMount], bootcamps: [bootcamps, bootcampsMount], fleet: [fleet, fleetMount], team: [team],
   };
   const [view, mount] = VIEWS[PAGE] || VIEWS.home;
