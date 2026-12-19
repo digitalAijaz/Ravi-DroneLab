@@ -277,7 +277,7 @@
           <h3>Get in Touch</h3>
           <p><strong>For collaboration:</strong><br>Prof. Ravi Kumar Gangwar<br>Email: <a href="mailto:ravi@iitism.ac.in">ravi@iitism.ac.in</a> / <a href="mailto:ravi8331@gmail.com">ravi8331@gmail.com</a></p>
           <p style="margin-top:16px;"><strong>For internship opportunities:</strong><br>Dr. Mohd Aijaz Siddiqui<br>Email: <a href="mailto:aijaz@iitism.ac.in">aijaz@iitism.ac.in</a></p>
-          <p style="margin-top:16px;"><strong>Sponsor:</strong> Ministry of Electronics and Information Technology (MeitY)<br><strong>Project:</strong> SwaYaan Programme</p>
+
         </div>
         <div class="card">
           <h3>Lab Address & Location</h3>
