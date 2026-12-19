@@ -304,7 +304,8 @@
             <svg style="width:18px;height:18px;flex-shrink:0;margin-top:2px;color:var(--brand);" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
             <span><strong>Drone Electronics Laboratory</strong><br>Room Number 636, Academic Complex<br>Department of Electronics Engineering<br>Indian Institute of Technology (Indian School of Mines) Dhanbad<br>Dhanbad-826004, Jharkhand, India</span>
           </p>
-          <div style="margin-top:16px; border-radius:8px; overflow:hidden; border:1px solid var(--line);">
+          <h3 style="margin-top:24px;margin-bottom:8px;">Direction</h3>
+          <div style="margin-top:12px; border-radius:8px; overflow:hidden; border:1px solid var(--line);">
             <iframe title="Drone Electronics Lab Map" width="100%" height="250" style="border:0;" loading="lazy" allowfullscreen src="https://maps.google.com/maps?q=23.811776633949968,86.44058726198027&z=17&output=embed"></iframe>
           </div>
         </div>
