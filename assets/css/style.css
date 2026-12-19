@@ -84,7 +84,7 @@ main:focus { outline: none; }
 .brand { display: flex; align-items: center; gap: 12px; color: var(--ink); }
 .brand:hover { text-decoration: none; }
 .brand-logo {
-  width: 40px; height: 40px; border-radius: 11px; object-fit: contain; background: var(--surface-2); padding: 2px;
+  width: 40px; height: 40px; object-fit: contain;
 }
 .brand-text { display: flex; flex-direction: column; line-height: 1.15; white-space: nowrap; }
 .brand-text strong { font-family: var(--head); font-size: 1rem; }
