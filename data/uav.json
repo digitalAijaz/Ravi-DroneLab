@@ -1,0 +1,265 @@
+{
+ "intro": "Drone systems developed by the team at the Drone Electronics Laboratory, IIT (ISM) Dhanbad, from concept to flight under the MeitY SwaYaan programme.",
+ "projects": [
+  {
+   "title": "Gesture-controlled drone",
+   "slides": [
+    {
+     "type": "video",
+     "src": "assets/uav/gesture/gesture-demo.mp4",
+     "poster": "assets/uav/gesture/gesture-demo-poster.webp",
+     "alt": "Video of the gesture-controlled drone flight test",
+     "caption": "Field flight test of the gesture-controlled drone."
+    },
+    {
+     "type": "image",
+     "src": "assets/uav/gesture/architecture.webp",
+     "alt": "Diagram of the gesture control chain from glove sensors to the drone",
+     "caption": "System architecture: hand gesture to MPU6050 and ESP32, over ESP-NOW to ESP8266, then MAVLink to the Pixhawk."
+    },
+    {
+     "type": "image",
+     "src": "assets/uav/gesture/gesture-mapping.webp",
+     "alt": "Table of hand gestures and the matching drone responses",
+     "caption": "Gesture set: tilt for direction, tap and hold for altitude, flat hand to hover."
+    },
+    {
+     "type": "image",
+     "src": "assets/uav/gesture/uart-wiring.webp",
+     "alt": "Wiring diagram from an ESP8266 board to a Pixhawk telemetry port",
+     "caption": "Wiring the ESP8266 receiver to the Pixhawk TELEM port over UART."
+    },
+    {
+     "type": "image",
+     "src": "assets/uav/gesture/bench-validation.webp",
+     "alt": "Breadboard prototype with Mission Planner radio calibration and serial monitor output",
+     "caption": "Bench validation: live channel response in Mission Planner and the controller's serial output."
+    }
+   ],
+   "desc": "A wearable controller that reads hand tilt and sends roll, pitch and throttle commands to a Pixhawk drone over ESP-NOW and MAVLink. First flight completed, with sub-millisecond average link latency.",
+   "tags": [
+    "ESP32",
+    "MAVLink",
+    "ArduPilot"
+   ]
+  },
+  {
+   "title": "Hybrid fixed-wing VTOL drone",
+   "slides": [
+    {
+     "type": "video",
+     "src": "assets/uav/vtol/vtol-media2.mp4",
+     "poster": "assets/uav/vtol/vtol-media2-poster.webp",
+     "alt": "Video of the hybrid VTOL drone taking off at night",
+     "caption": "Night flight test: vertical take-off of the hybrid VTOL."
+    },
+    {
+     "type": "video",
+     "src": "assets/uav/vtol/vtol-3d-printing.mp4",
+     "poster": "assets/uav/vtol/vtol-3d-printing-poster.webp",
+     "alt": "Timelapse video of an airframe part being 3D printed",
+     "caption": "3D printing an airframe section on the lab printer (timelapse)."
+    },
+    {
+     "type": "image",
+     "src": "assets/uav/vtol/vtol-airframe.webp",
+     "alt": "Top view of the assembled hybrid VTOL drone",
+     "caption": "The assembled QuadPlane: 3D-printed fuselage and wings with four lift motors."
+    },
+    {
+     "type": "image",
+     "src": "assets/uav/vtol/quadplane-frame.webp",
+     "alt": "VTOL top views labelling motors M1 to M4 with their clockwise and counter-clockwise spin directions",
+     "caption": "Motor order and spin directions for the QuadPlane frame class and type in ArduPlane."
+    },
+    {
+     "type": "image",
+     "src": "assets/uav/vtol/wing-cad.webp",
+     "alt": "CAD bottom and side views of a wing section with rod and servo mounts",
+     "caption": "Wing section in CAD with the carbon rod mount and the servo motor mount."
+    },
+    {
+     "type": "image",
+     "src": "assets/uav/vtol/here3-gps.webp",
+     "alt": "Here3+ GPS module with CAN connector pinouts",
+     "caption": "Here3+ GPS connected over the DroneCAN bus: CAN 1 and CAN 2 pinouts."
+    }
+   ],
+   "desc": "A 1.2 m, 4 kg QuadPlane that takes off like a multirotor and cruises like an aircraft. Designed for 3D printing with carbon-fibre spars, then integrated with Cube Orange+ avionics and ArduPlane.",
+   "tags": [
+    "SolidWorks",
+    "3D printing",
+    "ArduPlane"
+   ]
+  },
+  {
+   "title": "Custom flight controller",
+   "slides": [
+    {
+     "type": "video",
+     "src": "assets/uav/flightcontroller/fc-flight.mp4",
+     "poster": "assets/uav/flightcontroller/fc-flight-poster.webp",
+     "alt": "Video of a quadcopter flying with the custom flight controller",
+     "caption": "Outdoor flight test of a quadcopter running the custom flight controller."
+    },
+    {
+     "type": "image",
+     "src": "assets/uav/flightcontroller/hardware-architecture.webp",
+     "alt": "Block diagram of the custom flight controller hardware",
+     "caption": "Hardware architecture: STM32F411 Black Pill with IMU, barometer, compass, GPS, receiver and four ESCs."
+    },
+    {
+     "type": "image",
+     "src": "assets/uav/flightcontroller/wiring.webp",
+     "alt": "Wiring diagram of the STM32 flight controller",
+     "caption": "Wiring of sensors, GPS, receiver and motor outputs to the STM32 board."
+    },
+    {
+     "type": "image",
+     "src": "assets/uav/flightcontroller/inav-receiver.webp",
+     "alt": "INAV Configurator receiver tab showing channel values",
+     "caption": "Receiver set-up in the INAV 6.0 Configurator, with all channels responding."
+    },
+    {
+     "type": "image",
+     "src": "assets/uav/flightcontroller/quad-build.webp",
+     "alt": "Quadcopter with the custom flight controller and a radio transmitter",
+     "caption": "The quadcopter built around the custom controller."
+    }
+   ],
+   "desc": "A low-cost flight controller built on an STM32 with IMU, barometer, compass and GPS, running INAV firmware. It gives the lab an open platform for teaching and experiments.",
+   "tags": [
+    "STM32",
+    "INAV",
+    "Embedded systems"
+   ]
+  },
+  {
+   "title": "Propulsion design suite",
+   "slides": [
+    {
+     "type": "image",
+     "src": "assets/uav/propulsion/home.webp",
+     "alt": "UAV Design Suite home screen with module tiles",
+     "caption": "Home screen with the six design modules."
+    },
+    {
+     "type": "image",
+     "src": "assets/uav/propulsion/uav-sizing.webp",
+     "alt": "UAV sizing screen with design inputs and live weather",
+     "caption": "UAV sizing with live weather for air density."
+    },
+    {
+     "type": "image",
+     "src": "assets/uav/propulsion/blade-plots.webp",
+     "alt": "Plots of blade chord and pitch distribution",
+     "caption": "Blade chord and pitch distribution along the radius."
+    },
+    {
+     "type": "image",
+     "src": "assets/uav/propulsion/components.webp",
+     "alt": "Component recommendation screen with flight time estimates",
+     "caption": "Motor, ESC and battery recommendations with flight time."
+    },
+    {
+     "type": "image",
+     "src": "assets/uav/propulsion/live-telemetry.webp",
+     "alt": "Live telemetry dashboard connected to a flight controller",
+     "caption": "Live telemetry from the flight controller over MAVLink."
+    }
+   ],
+   "desc": "Software that sizes propellers from a thrust target using blade-element momentum theory and matches motors and batteries. Its predictions were checked against three real flights.",
+   "tags": [
+    "BEMT",
+    "PyQt6",
+    "MAVLink"
+   ]
+  },
+  {
+   "title": "Flight forensics and vision landing",
+   "slides": [
+    {
+     "type": "image",
+     "src": "assets/uav/forensics/log-collection.webp",
+     "alt": "Diagram of flight log collection through SD card and radio telemetry",
+     "caption": "How flight logs are collected: DataFlash on the SD card and telemetry over the radio link."
+    },
+    {
+     "type": "image",
+     "src": "assets/uav/forensics/dataflash-messages.webp",
+     "alt": "Mission Planner log browser listing DataFlash message types",
+     "caption": "DataFlash log message types viewed in Mission Planner."
+    },
+    {
+     "type": "image",
+     "src": "assets/uav/forensics/log-analysis-tools.webp",
+     "alt": "Flowchart of flight log analysis using four tools",
+     "caption": "Flight-log workflow across Mission Planner, MAVExplorer, ArduPilot WebTools and QGroundControl."
+    },
+    {
+     "type": "image",
+     "src": "assets/uav/forensics/vibration.webp",
+     "alt": "Plot of total vibration magnitude over flight time",
+     "caption": "Vibration analysis: a 62.7 m/s/s peak at 523 s against a 30 m/s/s safe limit."
+    },
+    {
+     "type": "image",
+     "src": "assets/uav/forensics/gps-compass.webp",
+     "alt": "Plots of GPS HDop, satellite count and compass field magnitude over time",
+     "caption": "GPS and compass health over a flight, with GPS glitch events marked."
+    },
+    {
+     "type": "image",
+     "src": "assets/uav/forensics/aruco-pipeline.webp",
+     "alt": "Flowchart of ArUco marker detection leading to autonomous landing",
+     "caption": "Towards GPS-free navigation: ArUco marker detection and pose estimation for precision landing."
+    }
+   ],
+   "desc": "Reconstructed a crash from flight logs across twelve flights, and built a GPS-free landing pipeline that guides the drone onto ArUco markers.",
+   "tags": [
+    "Log analysis",
+    "OpenCV",
+    "Raspberry Pi"
+   ]
+  },
+  {
+   "title": "Vision-based drone applications",
+   "slides": [
+    {
+     "type": "video",
+     "src": "assets/uav/vision/vision-19.mp4",
+     "poster": "assets/uav/vision/vision-19-poster.webp",
+     "alt": "Video of a small drone tracking a person in a corridor",
+     "caption": "Vision-based person tracking on a programmable drone, tested indoors."
+    },
+    {
+     "type": "video",
+     "src": "assets/uav/vision/vision-18.mp4",
+     "poster": "assets/uav/vision/vision-18-poster.webp",
+     "alt": "Video of webcam-based tracking driving a simulated drone display",
+     "caption": "Prototype: an object tracked by webcam steers a simulated drone in real time."
+    }
+   ],
+   "desc": "The lab’s first vision capabilities: face detection, gesture control, visual odometry and surveillance. These are now used in teaching and in defence training.",
+   "tags": [
+    "Python",
+    "OpenCV",
+    "Programmable UAVs"
+   ]
+  },
+  {
+   "title": "GPS-denied system",
+   "status": "Under development",
+   "slides": [
+    {
+     "type": "image",
+     "src": "assets/uav/gps-denied.webp",
+     "alt": "Drone platform for the GPS-denied system, with LiDAR and telemetry antennas",
+     "caption": "Drone platform for the GPS-denied system."
+    }
+   ],
+   "desc": "A drone system for flight without GPS. This work is under development.",
+   "tags": []
+  }
+ ]
+}

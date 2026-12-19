@@ -1,0 +1,52 @@
+{
+  "note": "Images are stored locally under images/ (downloaded from the old site).",
+  "base": "",
+  "profile": "images/ravi2.jpg",
+  "home_slider": [
+    "images/homepage/11.jpg",
+    "images/homepage/12.jpg",
+    "images/homepage/17.jpg",
+    "images/homepage/18.jpg",
+    "images/homepage/19.jpg",
+    "images/homepage/20.jpg",
+    "images/homepage/21.jpg",
+    "images/homepage/22.jpg"
+  ],
+  "group_photos": [
+    "images/research/0.jpg",
+    "images/research/1.jpg",
+    "images/research/2.jpg",
+    "images/research/3.jpg",
+    "images/research/4.jpg",
+    "images/research/5.jpg",
+    "images/research/6.jpg",
+    "images/research/7.jpg",
+    "images/research/8.jpg",
+    "images/research/9.jpg",
+    "images/research/10.jpg"
+  ],
+  "equipment_photos": [
+    "images/equip/0.jpg",
+    "images/equip/1.jpg",
+    "images/equip/2.jpg",
+    "images/equip/3.jpg",
+    "images/equip/4.jpg",
+    "images/equip/5.jpg",
+    "images/equip/6.jpg",
+    "images/equip/7.jpg",
+    "images/equip/8.jpg",
+    "images/equip/9.jpg",
+    "images/equip/10.jpg",
+    "images/equip/11.jpg",
+    "images/equip/12.jpg",
+    "images/equip/13.jpg"
+  ],
+  "anechoic_chamber": [
+    "images/0.jpg",
+    "images/1.jpg"
+  ],
+  "documents": [
+    "https://people.iitism.ac.in/~download/cv/978/978.pdf",
+    "https://people.iitism.ac.in/~ravi/extras/jobs.pdf"
+  ]
+}

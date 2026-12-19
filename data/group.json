@@ -1,0 +1,519 @@
+{
+ "current_members": {
+  "phd_students": [
+   {
+    "name": "Dr. Nibash Kumar Sahu",
+    "joined": "2024",
+    "image": "assets/images/cv-nibash.jpg",
+    "role": "Post-Doctoral Fellow",
+    "email": "nibash11@gmail.com",
+    "linkedin": "https://www.linkedin.com/in/dr-nibash-sahu-85898032/",
+    "cv": "cv.html?id=nibash"
+   },
+   {
+    "name": "Zeeshan Alam",
+    "joined": "2025",
+    "image": "assets/images/cv-zeeshan.jpg",
+    "role": "Ph.D. Scholar",
+    "email": "25dr0240@iitism.ac.in",
+    "cv": "cv.html?id=zeeshan"
+   },
+   {
+    "name": "Ankit Sharma",
+    "joined": "2026",
+    "image": "assets/images/cv-ankit.jpg",
+    "role": "Ph.D. Scholar",
+    "email": "26dr0008@iitism.ac.in",
+    "linkedin": "https://www.linkedin.com/in/ankit-sharma-b5599822b",
+    "cv": "cv.html?id=ankit"
+   },
+   {
+    "name": "Deepak A G",
+    "joined": "2026",
+    "image": "assets/images/cv-deepak.jpg",
+    "role": "Ph.D. Scholar",
+    "email": "26DP0152@iitism.ac.in",
+    "linkedin": "https://www.linkedin.com/in/deepak-a-g-1b544076",
+    "cv": "cv.html?id=deepak"
+   }
+  ],
+  "project_staff": [
+   {
+    "name": "Dr. Mohd Aijaz Siddiqui",
+    "joined": "2025",
+    "image": "assets/images/aijaz.jpeg",
+    "role": "Project Leader",
+    "project": "MeitY SwaYaan Project",
+    "cv": "cv.html?id=aijaz",
+    "email": "aijaz@iisc.ac.in",
+    "linkedin": "https://www.linkedin.com/in/eraijaz/"
+   },
+   {
+    "name": "Nekkalapu Harichand",
+    "joined": "2026",
+    "image": "assets/images/cv-harichand.jpg",
+    "role": "Project Associate-I",
+    "email": "harichandnekkalapu@gmail.com",
+    "linkedin": "https://www.linkedin.com/in/harichandnekkalapu",
+    "cv": "cv.html?id=harichand",
+    "project": "MeitY SwaYaan Project"
+   },
+   {
+    "name": "Jogesh Nammi",
+    "joined": "2026",
+    "image": "assets/images/cv-jogesh.jpg",
+    "role": "Project Assistant",
+    "email": "jogeshnammi068@gmail.com",
+    "linkedin": "https://www.linkedin.com/in/jogesh-nammi-676760293",
+    "cv": "cv.html?id=jogesh",
+    "project": "MeitY SwaYaan Project"
+   }
+  ],
+  "interns": [
+   {
+    "name": "Md. Kaif Nezami",
+    "joined": "2026",
+    "image": "assets/images/cv-kaif.jpg",
+    "role": "Project Intern",
+    "project": "MeitY SwaYaan Project",
+    "email": "mdkaif.ece24@bitsindri.ac.in",
+    "linkedin": "https://www.linkedin.com/in/md-kaif-nezami-029507313",
+    "cv": "cv.html?id=kaif"
+   },
+   {
+    "name": "Vinay Singh",
+    "joined": "2026",
+    "image": "assets/images/cv-vinay.jpg",
+    "role": "Project Intern",
+    "project": "MeitY SwaYaan Project",
+    "email": "vinaysingh45745@gmail.com",
+    "linkedin": "https://www.linkedin.com/in/vinay-singh-4a58a4280/",
+    "cv": "cv.html?id=vinay"
+   }
+  ],
+  "alumni": [
+   {
+    "name": "Dr. Reena Kumari",
+    "joined": "2013",
+    "image": "assets/images/cv-reena.jpg",
+    "role": "Ph.D.",
+    "email": "reena.ece@mnit.ac.in",
+    "linkedin": "https://www.linkedin.com/in/dr-reena-kumari-317b862aa/",
+    "cv": "cv.html?id=reena"
+   },
+   {
+    "name": "Dr. Gourab Das",
+    "joined": "2014",
+    "image": "assets/images/cv-gourab.jpg",
+    "role": "Ph.D.",
+    "email": "gourabdas@pec.edu.in",
+    "linkedin": "https://www.linkedin.com/in/gourab-das-22126966/",
+    "cv": "cv.html?id=gourab"
+   },
+   {
+    "name": "Dr. Anand Sharma",
+    "joined": "2014",
+    "image": "assets/images/cv-anand.jpg",
+    "role": "Ph.D.",
+    "email": "anandsharma@mnnit.ac.in",
+    "cv": "cv.html?id=anand"
+   },
+   {
+    "name": "Dr. Nikesh Kumar Sahu",
+    "joined": "2015",
+    "image": "assets/images/cv-nikesh.jpg",
+    "role": "Ph.D.",
+    "email": "nikesh.sahu100@gmail.com",
+    "cv": "cv.html?id=nikesh"
+   },
+   {
+    "name": "Dr. Amit Pandey",
+    "joined": "2019",
+    "image": "assets/images/cv-amit.jpg",
+    "role": "Ph.D.",
+    "email": "amitpandeynitn@gmail.com",
+    "linkedin": "https://www.linkedin.com/in/amit-pandey-487a6a195/",
+    "cv": "cv.html?id=amit"
+   },
+   {
+    "name": "Rishi Kashyap",
+    "joined": "2019",
+    "image": "assets/images/cv-rishi.jpg",
+    "role": "M.Tech.",
+    "email": "rishikashyapbcas@gmail.com",
+    "linkedin": "https://www.linkedin.com/in/rishi-k-63489616a",
+    "cv": "cv.html?id=rishi"
+   },
+   {
+    "name": "Ravi Kumar Agrahari",
+    "joined": "2022",
+    "image": "assets/images/cv-agrahari.jpg",
+    "role": "M.Tech.",
+    "email": "raviagrahari0307@gmail.com",
+    "cv": "cv.html?id=agrahari"
+   },
+   {
+    "name": "Milind Yadav",
+    "joined": "2022",
+    "image": "assets/images/cv-milind.jpg",
+    "role": "M.Tech.",
+    "email": "milindy007@gmail.com",
+    "linkedin": "https://www.linkedin.com/in/milind-yadav-17b446169",
+    "cv": "cv.html?id=milind"
+   },
+   {
+    "name": "Ishu Kumar",
+    "joined": "2024",
+    "image": "assets/images/cv-ishu.jpg",
+    "role": "M.Tech.",
+    "email": "ishukumar174@gmail.com",
+    "linkedin": "https://www.linkedin.com/in/ishu-kumar-b2096b217",
+    "cv": "cv.html?id=ishu"
+   },
+   {
+    "name": "Muhammed Danish M P",
+    "joined": "2024",
+    "image": "assets/images/cv-danish.jpg",
+    "role": "M.Tech.",
+    "email": "muhammeddanishmp308038@gmail.com",
+    "linkedin": "https://www.linkedin.com/in/muhammed-danish-mp-64485a212",
+    "cv": "cv.html?id=danish"
+   }
+  ],
+  "former_project_staff": []
+ },
+ "phd_supervision": [
+  {
+   "n": 1,
+   "name": "Pinku Ranjan",
+   "title": "Studies on Multi-Element Multi-Segment Dielectric Resonator Antennas for Microwave Applications",
+   "registered": "2012",
+   "completed": "2017",
+   "submitted": "",
+   "position": "Assistant Professor, Atal Bihari Vajpayee-Indian Institute of Information Technology and Management (ABV-IIITM), Gwalior"
+  },
+  {
+   "n": 2,
+   "name": "Anil Kumar Singh",
+   "title": "Studies on Annular Ring Microstrip Antenna for Different Applications",
+   "registered": "2012",
+   "completed": "2016",
+   "submitted": "",
+   "position": "Professor, Faculty of Engineering and Technology, MJP Rohilkhand University, Bareilly, UP"
+  },
+  {
+   "n": 3,
+   "name": "Anand Sharma",
+   "title": "Theoretical and experimental investigations on Wideband and Multiband Dielectric Resonator Antennas for Microwave Applications",
+   "registered": "2014",
+   "completed": "2018",
+   "submitted": "",
+   "position": "Assistant Professor, Motilal Nehru National Institute of Technology, Allahabad"
+  },
+  {
+   "n": 4,
+   "name": "Anshul Gupta",
+   "title": "Investigations on Wideband and Multiband Dielectric Resonator Antennas for Microwave Applications",
+   "registered": "2013",
+   "completed": "2019",
+   "submitted": "",
+   "position": "Associate Professor, National Institute of Technology, Raipur"
+  },
+  {
+   "n": 5,
+   "name": "Reena Kumari",
+   "title": "Investigation on Circularly Polarized Dielectric Resonator Antennas for Wide-Band and Multiband Applications",
+   "registered": "2013",
+   "completed": "2019",
+   "submitted": "",
+   "position": "Assistant Professor, Malviya National Institute of Technology, Jaipur"
+  },
+  {
+   "n": 6,
+   "name": "Yatendra Kumar",
+   "title": "Theoretical and Experimental Investigations on Circularly Polarized Microstrip Antennas for Wireless Application",
+   "registered": "2014",
+   "completed": "2022",
+   "submitted": "",
+   "position": "Professor, Faculty of Engineering and Technology, MJP Rohilkhand University, Bareilly, UP"
+  },
+  {
+   "n": 7,
+   "name": "Gourab Das",
+   "title": "Performance Improvement of Multiple-Input-Multiple-Output Dielectric Resonator Antennas using Isolation Techniques",
+   "registered": "2015",
+   "completed": "2020",
+   "submitted": "",
+   "position": "Assistant Professor, Punjab college of Engineering, Chandigarh"
+  },
+  {
+   "n": 8,
+   "name": "Nikesh Kumar Sahu",
+   "title": "Dielectric Resonator Antennas with Improved Isolation Characteristics for MIMO Applications",
+   "registered": "2016",
+   "completed": "2022",
+   "submitted": "",
+   "position": "Senior RF Engg. Amphenol Omniconnect India Pvt Ltd"
+  },
+  {
+   "n": 9,
+   "name": "Tarun Prakash",
+   "title": "Investigation on planer antenna arrays for high gain applications",
+   "registered": "2019",
+   "completed": "2022",
+   "submitted": "",
+   "position": "Assistant Professor, Rashtrakavi Ramdhari Singh Dinkar College of Engineering, Begusarai"
+  },
+  {
+   "n": 10,
+   "name": "Kundan Kumar Suman",
+   "title": "Design and Analysis of Antenna Arrays for Radar and Modern Communication Applications",
+   "registered": "2018",
+   "completed": "2025",
+   "submitted": "",
+   "position": "Post doctoral fellow, University of Alberta, Canada"
+  },
+  {
+   "n": 11,
+   "name": "Tripta Kumari",
+   "title": "Performance Improvement of MIMO DRA for Advance Wireless Applications",
+   "registered": "2018",
+   "completed": "2025",
+   "submitted": "",
+   "position": "Assistant Professor"
+  },
+  {
+   "n": 12,
+   "name": "Virendra Kumar",
+   "title": "Design and Development of Calibration Techniques for Active Phased Arrays",
+   "registered": "2018",
+   "completed": "2025",
+   "submitted": "",
+   "position": "Scientist F, LRDE Bangalore"
+  },
+  {
+   "n": 13,
+   "name": "Poonam Kumari",
+   "title": "Design and Analysis of Ultra-Wideband and Frequency Reconfigurable Dielectric Resonator Antennas for MIMO Applications",
+   "registered": "2017",
+   "completed": "2026",
+   "submitted": "",
+   "position": "Assistant Professor, Bhagalpur College of Engineering, Bhagalpur"
+  },
+  {
+   "n": 14,
+   "name": "Amit Kumar Pandey",
+   "title": "Design and Analysis of SIW-Based Self-Diplexing Antennas for IoT Applications",
+   "registered": "2019",
+   "completed": "2026",
+   "submitted": "",
+   "position": ""
+  },
+  {
+   "n": 15,
+   "name": "Divyanshi Srivastava",
+   "title": "Compact Multiband Conformal Antenna for Vehicular Applications",
+   "registered": "2020",
+   "completed": "2026",
+   "submitted": "",
+   "position": ""
+  },
+  {
+   "n": 16,
+   "name": "Aksraj",
+   "title": "Design, Analysis, and Realization of Frequency Scalable Meta-Structures for Electromagnetic Applications",
+   "registered": "2019",
+   "completed": "",
+   "submitted": "2025",
+   "position": ""
+  }
+ ],
+ "mtech_supervision": [
+  {
+   "n": 1,
+   "name": "Abhay Krishan Yadav",
+   "title": "Studies on SAR reduction in Bio-medium using Metamaterials",
+   "status": "Completed"
+  },
+  {
+   "n": 2,
+   "name": "Gourab Das",
+   "title": "Experimental and theoretical investigations of Dielectric Resonator Antenna Array for Radar Application",
+   "status": "Completed"
+  },
+  {
+   "n": 3,
+   "name": "Nikesh Kumar Sahu",
+   "title": "Investigations on Circular polarized Dielectric Resonator Antenna for Wireless Application",
+   "status": "Completed"
+  },
+  {
+   "n": 4,
+   "name": "Piyush Okas",
+   "title": "Design and Development of Super Wideband Antennas",
+   "status": "Completed"
+  },
+  {
+   "n": 5,
+   "name": "Tripta Kumari",
+   "title": "MIMO DRA for UWB Applications",
+   "status": "Completed"
+  },
+  {
+   "n": 6,
+   "name": "Kundan Kumar",
+   "title": "Antenna arrays for RADAR Applications",
+   "status": "Completed"
+  },
+  {
+   "n": 7,
+   "name": "Surbhi Gupta",
+   "title": "Multiband DRA for Wireless Applications",
+   "status": "Completed"
+  },
+  {
+   "n": 8,
+   "name": "Debolina Sur",
+   "title": "Studies on Fractal DRAs",
+   "status": "Completed"
+  },
+  {
+   "n": 9,
+   "name": "Pallavi",
+   "title": "Investigation on MIMO DRAs",
+   "status": "Completed"
+  },
+  {
+   "n": 10,
+   "name": "Chandra Gopal",
+   "title": "Antennas for 5G Application",
+   "status": "Completed"
+  },
+  {
+   "n": 11,
+   "name": "Juhi Modi",
+   "title": "Antenna arrays for High Gain Applications",
+   "status": "Completed"
+  },
+  {
+   "n": 12,
+   "name": "Rishi Kashyap",
+   "title": "RCS Simulation, Measurement and Chaff Analysis",
+   "status": "Completed"
+  },
+  {
+   "n": 13,
+   "name": "Vartika Srivastva",
+   "title": "Compact Multi-band Dielectric Resonator Antennas for GPS and IRNSS Applications",
+   "status": "Completed"
+  },
+  {
+   "n": 14,
+   "name": "Purnima",
+   "title": "RF sensor array for dielectric properties measurement of crude oil",
+   "status": "Completed"
+  },
+  {
+   "n": 15,
+   "name": "Ashish Kumar",
+   "title": "Design and Development of Stripline Fast Faraday Cup to measure ion beam profile",
+   "status": "Completed"
+  },
+  {
+   "n": 16,
+   "name": "Vivek Kumar",
+   "title": "Investigation of broadband Antennas for EW applications",
+   "status": "Completed"
+  },
+  {
+   "n": 17,
+   "name": "Rakhi Singh (2019-21)",
+   "title": "Design and development of compact MIMO antennas for a portable device",
+   "status": "Completed"
+  },
+  {
+   "n": 18,
+   "name": "Akash (2019-21)",
+   "title": "Investigation on compact UWB Antennas for GPR application",
+   "status": "Completed"
+  },
+  {
+   "n": 19,
+   "name": "Ravi Kumar Agrahari (2020-22)",
+   "title": "Broadband Conformal Antenna for Airborne Application",
+   "status": "Completed"
+  },
+  {
+   "n": 20,
+   "name": "Ankita Suman (2021-23)",
+   "title": "Circularly polarized multiband antenna for GPS and IRNS application",
+   "status": "Completed"
+  },
+  {
+   "n": 21,
+   "name": "Akashdeep (2022-24)",
+   "title": "Design and Development of SIW based Antenna arrays for 5G/6G Wireless Applications",
+   "status": "Completed"
+  },
+  {
+   "n": 22,
+   "name": "Milind Yadav (2022-24)",
+   "title": "Design and Development of Full-Duplex Tx/Rx Antennas for Vehicular Communications",
+   "status": "Completed"
+  },
+  {
+   "n": 23,
+   "name": "Sushmita Kumari (2023-25)",
+   "title": "SIW-Based mm-Wave Self-Multiplexing Antenna Arrays for IoT Applications",
+   "status": "Completed"
+  },
+  {
+   "n": 24,
+   "name": "Deepak AG (2023-25)",
+   "title": "Full Duplex Filtering Antenna for Vehicular Application",
+   "status": "Completed"
+  },
+  {
+   "n": 25,
+   "name": "Mohd. Danish (2024-26)",
+   "title": "Development of broadband conformal antennas",
+   "status": "Completed"
+  },
+  {
+   "n": 26,
+   "name": "Ishu Kumar (2024-26)",
+   "title": "SIW based mm wave Antenna Arrays for Vehicular Applications",
+   "status": "Completed"
+  },
+  {
+   "n": 27,
+   "name": "M. Sanjay Vardhan (2025-27)",
+   "title": "Design and simulation of a compact, multi-functional antenna system for automotive vehicular applications",
+   "status": "Ongoing"
+  },
+  {
+   "n": 28,
+   "name": "Anurag Bharti (2026-28)",
+   "title": "Design and development of Substrate-integrated Dielectric resonator antenna array for Millimeter wave Applications",
+   "status": "Ongoing"
+  },
+  {
+   "n": 29,
+   "name": "Ramesh (2026-28)",
+   "title": "Design and development of conformal millimeter wave MIMO antenna system with stealth capabilities for UAV Applications",
+   "status": "Ongoing"
+  },
+  {
+   "n": 30,
+   "name": "SOORYA R (2026-28)",
+   "title": "Design and development of compact broadband planar antenna for direction finding applications",
+   "status": "Ongoing"
+  },
+  {
+   "n": 31,
+   "name": "YALANGI KENNY NISANTH (2026-28)",
+   "title": "Design and development of a compact multi-functional antenna system for automotive vehicular applications",
+   "status": "Ongoing"
+  }
+ ]
+}

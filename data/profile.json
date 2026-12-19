@@ -1,0 +1,280 @@
+{
+ "_meta": {
+  "source_site": "https://people.iitism.ac.in/~ravi/",
+  "backed_up_on": "2026-11-25",
+  "note": "Extracted via a page-to-text summarizer, not a raw HTML download. Bio paragraphs on the home page are condensed rewrites; wording should be re-checked against the live page before publishing. Site images were NOT downloaded (see images.json for URLs)."
+ },
+ "name": "Dr. Ravi Kumar Gangwar",
+ "designation": "Professor, Department of Electronics Engineering, IIT (ISM) Dhanbad",
+ "address": "Indian Institute of Technology (Indian School of Mines) Dhanbad, Dhanbad - 826004, Jharkhand, India",
+ "emails": [
+  "ravi@iitism.ac.in",
+  "ravi8331@gmail.com"
+ ],
+ "research_interests": [
+  "Dielectric Resonator Antenna",
+  "MIMO Antennas",
+  "Microstrip Antenna",
+  "Bio-Electromagnetics",
+  "Unmanned Aerial Systems"
+ ],
+ "bio_condensed": [
+  "Dr. Ravi Kumar Gangwar is a Professor in the Department of Electronics Engineering at IIT (ISM) Dhanbad, where he has served since June 2012. He received his Ph.D. in Electronics Engineering from IIT (BHU) Varanasi in 2011. He is a Senior Member of IEEE and URSI, and a Fellow of IETE and the Institution of Engineers (India).",
+  "Published over 122 journal papers and 95 conference papers (home page figures; the publications page itself lists 132 journal and 104 conference entries).",
+  "Supervised 10 Ph.D. and 21 M.Tech. students; currently supervising 10 Ph.D. and 2 M.Tech. students. Completed or running 10 R&D projects (about 4 crore rupees) funded by DRDO, SERB-DST, ISRO and others.",
+  "He serves as Associate Editor of IEEE Access, IET Circuits, Devices & Systems and Scientific Reports, and as Academic Editor of the International Journal of Antennas and Propagation and the International Journal of RF and Microwave Computer-Aided Engineering. He was Head of the Department of Electronics Engineering from January 2023 to June 2026 and Associate Dean (R&D) from 2019 to 2023."
+ ],
+ "home_page_statistics": [
+  {
+   "label": "Research papers in international journals",
+   "value": "122+"
+  },
+  {
+   "label": "Conference proceedings papers",
+   "value": "95"
+  },
+  {
+   "label": "Ph.D. students guided",
+   "value": "10"
+  },
+  {
+   "label": "M.Tech. students guided",
+   "value": "21"
+  },
+  {
+   "label": "Ph.D. students currently supervised",
+   "value": "10"
+  },
+  {
+   "label": "M.Tech. students currently supervised",
+   "value": "2"
+  },
+  {
+   "label": "R&D projects completed or ongoing",
+   "value": "10"
+  },
+  {
+   "label": "Total project value",
+   "value": "approx. 4 crore rupees"
+  }
+ ],
+ "home_page_highlights": {
+  "awards": [
+   "INSA Visiting Scientist Fellowship",
+   "IETE Smt. Ranjana Pal Memorial Award (2020)",
+   "Z. H. Sholapurwala Award (2023)",
+   "IE(I) JSC Engineers of the Year Award (2024)"
+  ],
+  "memberships": [
+   "Senior Member, IEEE Antennas and Propagation Society",
+   "Member, IET (UK)",
+   "Fellow, Institution of Engineers (India)",
+   "Fellow, IETE (India)"
+  ]
+ },
+ "links": {
+  "cv_pdf": "assets/docs/Ravi_Kumar_Gangwar_CV.pdf",
+  "scopus": "https://www.scopus.com/authid/detail.uri?authorId=35203333800",
+  "google_scholar": "https://scholar.google.com/citations?user=WuO_Ze0AAAAJ&hl=en",
+  "linkedin": "https://www.linkedin.com/in/ravi-kumar-gangwar-47b9aa5/",
+  "irins": "https://iitism.irins.org/profile/97523"
+ },
+ "site_navigation": [
+  {
+   "label": "Home",
+   "path": "/"
+  },
+  {
+   "label": "Education",
+   "path": "/education.php"
+  },
+  {
+   "label": "Awards",
+   "path": "/awards.php"
+  },
+  {
+   "label": "Publications - Books",
+   "path": "/publication.php#book"
+  },
+  {
+   "label": "Publications - Journals",
+   "path": "/publication.php#journal"
+  },
+  {
+   "label": "Publications - Conferences",
+   "path": "/publication.php#conf"
+  },
+  {
+   "label": "Workshops",
+   "path": "/workshop.php"
+  },
+  {
+   "label": "Editorial Activities",
+   "path": "/editorial.php"
+  },
+  {
+   "label": "Sponsored Projects",
+   "path": "/sponsored-projects.php"
+  },
+  {
+   "label": "Contribution (reviewer)",
+   "path": "/contribution.php"
+  },
+  {
+   "label": "Invited Talks",
+   "path": "/invited-talks.php"
+  },
+  {
+   "label": "Research Group",
+   "path": "/research-group.php"
+  },
+  {
+   "label": "Research Facilities",
+   "path": "/research-facility.php"
+  },
+  {
+   "label": "Course Taught",
+   "path": "/coursetaught.php"
+  },
+  {
+   "label": "Professional Activities",
+   "path": "/professional-activity.php"
+  },
+  {
+   "label": "Curriculum Vitae",
+   "path": "https://people.iitism.ac.in/~download/cv/978/978.pdf"
+  },
+  {
+   "label": "Media Coverage",
+   "path": "#  (placeholder, no content)"
+  },
+  {
+   "label": "Careers",
+   "path": "/jobs.php"
+  }
+ ],
+ "education": [
+  {
+   "degree": "Ph.D.",
+   "field": "Electronics Engineering",
+   "institution": "Indian Institute of Technology (BHU), Varanasi",
+   "from": "January 2007",
+   "to": "March 2011"
+  },
+  {
+   "degree": "B.Tech",
+   "field": "Electronics and Communication Engineering",
+   "institution": "Dr. A.P.J. Abdul Kalam Technical University, Lucknow, Uttar Pradesh",
+   "from": "July 2002",
+   "to": "June 2006"
+  }
+ ],
+ "experience": [
+  {
+   "position": "SRF/JRF",
+   "institution": "IIT (BHU), Varanasi",
+   "from": "April 2007",
+   "to": "March 2011"
+  },
+  {
+   "position": "Assistant Professor",
+   "institution": "Jaypee University of Engineering and Technology, Guna",
+   "from": "July 2011",
+   "to": "May 2012"
+  },
+  {
+   "position": "Assistant Professor",
+   "institution": "IIT (ISM) Dhanbad",
+   "from": "June 2012",
+   "to": "May 2019"
+  },
+  {
+   "position": "Associate Professor",
+   "institution": "IIT (ISM) Dhanbad",
+   "from": "June 2019",
+   "to": "June 2024"
+  },
+  {
+   "position": "Professor",
+   "institution": "IIT (ISM) Dhanbad",
+   "from": "July 2024",
+   "to": "Till date"
+  }
+ ],
+ "totals": {
+  "educational_experience": "8 years",
+  "professional_experience": "19.5 years"
+ },
+ "editorial_roles": [
+  "Associate Editor, IEEE Access",
+  "Associate Editor, IET Circuits, Devices & Systems",
+  "Academic Editor, International Journal of Antennas and Propagation",
+  "Academic Editor, International Journal of RF and Microwave Computer-Aided Engineering",
+  "Associate Editor, Scientific Reports",
+  "Editor of International Journal of Communications, Network and System Sciences (IJCNS)"
+ ],
+ "reviewer_for_journals": [
+  "IEEE Transactions on Microwave Theory and Techniques",
+  "IEEE Transactions on Vehicular Technology",
+  "IEEE Transactions on Circuits and Systems II: Express Briefs",
+  "IEEE Transactions on Electromagnetic Compatibility",
+  "IEEE Transaction of Antenna and Propagation",
+  "IEEE Antenna and Propagation Letter",
+  "IEEE Antenna and Propagation Magazine",
+  "IEEE Communication Magazine",
+  "IET Microwave, Antennas and Propagation",
+  "IET Electronics Letters",
+  "IEEE Access",
+  "Scientific Report",
+  "International Journal of RF and Microwave Computer Aided Engineering",
+  "Microwave and Optical Technology Letter",
+  "Progress in Electromagnetics Research (PIER)",
+  "Wireless Personnel Communication",
+  "International Journal of Electronics",
+  "International Journal of Electronics Letters",
+  "International Journal of Microwave and Wireless Technology",
+  "AEU International Journal of Electronics and Communication",
+  "Journal of Electromagnetic Waves and Applications",
+  "Journal of Electronic Materials",
+  "IETE Technical Review",
+  "Ceramic International"
+ ],
+ "memberships": [
+  {
+   "body": "URSI",
+   "grade": "Senior Member"
+  },
+  {
+   "body": "IEEE (General & AP Society)",
+   "grade": "Senior Member",
+   "membership_no": "90346036"
+  },
+  {
+   "body": "Institution of Engineering and Technology (IET), UK",
+   "grade": "Member",
+   "membership_no": "1100894557"
+  },
+  {
+   "body": "Institution of Engineers India",
+   "grade": "Fellow",
+   "membership_no": "F-1313084"
+  },
+  {
+   "body": "Institution of Electronics and Telecommunication Engineers India (IETE)",
+   "grade": "Fellow",
+   "membership_no": "F-501341"
+  },
+  {
+   "body": "Indian Radio Science Society (InRaSS)",
+   "grade": "Life Member",
+   "membership_no": "LM0332022"
+  }
+ ],
+ "website_credit": "Website designed and developed by Malav Thakkar (https://www.linkedin.com/in/malav-thakkar-011517200/)",
+ "citation_metrics": {
+  "source": "Google Scholar (CV, December 2026)",
+  "citations": "3570",
+  "h_index": "33",
+  "i10_index": "89"
+ }
+}
