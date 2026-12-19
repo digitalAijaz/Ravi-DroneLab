@@ -275,28 +275,30 @@
       <div class="grid grid-2">
         <div class="card">
           <h3>Prof. Ravi Kumar Gangwar</h3>
-          <p style="margin-bottom:8px;"><strong>For collaboration</strong></p>
+          <p style="margin-bottom:8px;color:var(--muted);"><strong>Professor</strong><br>Department of Electronics Engineering<br>Indian Institute of Technology (Indian School of Mines) Dhanbad<br>Dhanbad-826004, Jharkhand, India</p>
+          <p style="margin-bottom:4px;"><strong>For collaboration</strong></p>
           <p style="display:flex;align-items:flex-start;gap:8px;margin:6px 0;">
-            <svg style="width:18px;height:18px;flex-shrink:0;margin-top:2px;" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
+            <svg style="width:18px;height:18px;flex-shrink:0;margin-top:2px;color:var(--brand);" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
             <span>Email ID: <a href="mailto:ravi@iitism.ac.in">ravi@iitism.ac.in</a>, <a href="mailto:ravi8331@gmail.com">ravi8331@gmail.com</a></span>
           </p>
 
-          <h3 style="margin-top:24px;">Dr. Mohd Aijaz Siddiqui</h3>
-          <p style="margin-bottom:8px;"><strong>For internship opportunities</strong></p>
+          <h3 style="margin-top:28px;">Dr. Mohd Aijaz Siddiqui</h3>
+          <p style="margin-bottom:8px;color:var(--muted);"><strong>Project Leader, MeitY SwaYaan Project</strong><br>Department of Electronics Engineering<br>Indian Institute of Technology (Indian School of Mines) Dhanbad<br>Dhanbad-826004, Jharkhand, India</p>
+          <p style="margin-bottom:4px;"><strong>For internship opportunities</strong></p>
           <p style="display:flex;align-items:flex-start;gap:8px;margin:6px 0;">
-            <svg style="width:18px;height:18px;flex-shrink:0;margin-top:2px;" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+            <svg style="width:18px;height:18px;flex-shrink:0;margin-top:2px;color:var(--brand);" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
             <span>Contact: <a href="tel:+919473521961">+91-9473521961</a></span>
           </p>
           <p style="display:flex;align-items:flex-start;gap:8px;margin:6px 0;">
-            <svg style="width:18px;height:18px;flex-shrink:0;margin-top:2px;" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
+            <svg style="width:18px;height:18px;flex-shrink:0;margin-top:2px;color:var(--brand);" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
             <span>Email ID: <a href="mailto:aijaz@iitism.ac.in">aijaz@iitism.ac.in</a></span>
           </p>
         </div>
         <div class="card">
-          <h3>Lab Address & Location</h3>
+          <h3>Lab Address</h3>
           <p style="display:flex;align-items:flex-start;gap:8px;margin-bottom:12px;">
-            <svg style="width:18px;height:18px;flex-shrink:0;margin-top:2px;" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
-            <span><strong>Drone Electronics Laboratory</strong><br>Room Number 636, Academic Complex<br>Department of Electronics Engineering<br>Indian Institute of Technology (ISM) Dhanbad<br>Dhanbad-826004, Jharkhand, India</span>
+            <svg style="width:18px;height:18px;flex-shrink:0;margin-top:2px;color:var(--brand);" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+            <span><strong>Drone Electronics Laboratory</strong><br>Room Number 636, Academic Complex<br>Department of Electronics Engineering<br>Indian Institute of Technology (Indian School of Mines) Dhanbad<br>Dhanbad-826004, Jharkhand, India</span>
           </p>
           <div style="margin-top:16px; border-radius:8px; overflow:hidden; border:1px solid var(--line);">
             <iframe title="Drone Electronics Lab Map" width="100%" height="250" style="border:0;" loading="lazy" allowfullscreen src="https://maps.google.com/maps?q=23.811776633949968,86.44058726198027&z=17&output=embed"></iframe>
