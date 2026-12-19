@@ -16,11 +16,11 @@ OUT = ROOT / "assets" / "js" / "data.js"
 
 # file name, page key, <title> prefix, meta description
 PAGES = [
-    ("index.html", "home", "Home", "Drone Electronics Laboratory, Department of Electronics Engineering, IIT (ISM) Dhanbad. Set up by Prof. Ravi Kumar Gangwar under the MeitY SwaYaan programme."),
-    ("uav.html", "uav", "UAV Systems", "Drone systems developed by the Drone Electronics Laboratory, IIT (ISM) Dhanbad."),
-    ("bootcamps.html", "bootcamps", "Drone Bootcamps & Workshop", "Drone bootcamps and workshops conducted by the Drone Electronics Laboratory, IIT (ISM) Dhanbad."),
-    ("fleet.html", "fleet", "Drone Fleet & Facilities", "Drones and equipment of the Drone Electronics Laboratory, IIT (ISM) Dhanbad."),
-    ("team.html", "team", "Project Team", "Project team of the Drone Electronics Laboratory, IIT (ISM) Dhanbad."),
+    ("index.html", "home", "Home", "Drone Electronics Lab, Department of Electronics Engineering, IIT (ISM) Dhanbad. Set up by Prof. Ravi Kumar Gangwar under the MeitY SwaYaan programme."),
+    ("uav.html", "uav", "UAV Systems", "Drone systems developed by the Drone Electronics Lab, IIT (ISM) Dhanbad."),
+    ("bootcamps.html", "bootcamps", "Drone Bootcamps & Workshop", "Drone bootcamps and workshops conducted by the Drone Electronics Lab, IIT (ISM) Dhanbad."),
+    ("fleet.html", "fleet", "Drone Fleet & Facilities", "Drones and equipment of the Drone Electronics Lab, IIT (ISM) Dhanbad."),
+    ("team.html", "team", "Project Team", "Project team of the Drone Electronics Lab, IIT (ISM) Dhanbad."),
 ]
 
 SITE_NAME = "Dr. Ravi Kumar Gangwar"
@@ -45,7 +45,7 @@ TEMPLATE = """<!doctype html>
     <div class="container header-inner">
       <a href="index.html" class="brand">
         <span class="brand-mark">DEL</span>
-        <span class="brand-text"><strong>Drone Electronics Lab</strong><small>Department of Electronics Engineering, IIT (ISM) Dhanbad</small></span>
+        <span class="brand-text"><strong>Home</strong><small>Department of Electronics Engineering, IIT (ISM) Dhanbad</small></span>
       </a>
       <nav class="site-nav" id="site-nav"></nav>
       <div class="header-actions">
