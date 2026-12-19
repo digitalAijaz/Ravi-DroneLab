@@ -21,6 +21,7 @@ PAGES = [
     ("bootcamps.html", "bootcamps", "Drone Bootcamps & Workshop", "Drone bootcamps and workshops conducted by the Drone Electronics Lab, IIT (ISM) Dhanbad."),
     ("fleet.html", "fleet", "Drone Fleet & Facilities", "Drones and equipment of the Drone Electronics Lab, IIT (ISM) Dhanbad."),
     ("team.html", "team", "Project Team", "Project team of the Drone Electronics Lab, IIT (ISM) Dhanbad."),
+    ("contact.html", "contact", "Contact Us", "Contact the Drone Electronics Lab, Department of Electronics Engineering, IIT (ISM) Dhanbad."),
 ]
 
 SITE_NAME = "Dr. Ravi Kumar Gangwar"
@@ -42,12 +43,7 @@ TEMPLATE = """<!doctype html>
 </head>
 <body data-page="{page}">
   <header class="site-header">
-    <div style="background:var(--brand-soft);font-size:0.85rem;padding:6px 0;border-bottom:1px solid var(--line);">
-      <div class="container" style="display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:8px;">
-        <span>Contact: <a href="mailto:ravi@iitism.ac.in">ravi@iitism.ac.in</a> | <a href="mailto:ravi8331@gmail.com">ravi8331@gmail.com</a></span>
-        <span>MeitY SwaYaan Project, IIT (ISM) Dhanbad</span>
-      </div>
-    </div>
+
     <div class="container header-inner">
       <a href="index.html" class="brand">
         <img class="brand-logo" src="assets/images/dronelab/lab-logo.png" alt="Drone Electronics Lab Logo">

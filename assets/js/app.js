@@ -65,6 +65,7 @@
     ["bootcamps", "Bootcamps & Workshop"],
     ["fleet", "Fleet & Facilities"],
     ["team", "Project Team"],
+    ["contact", "Contact"],
   ];
   const pageUrl = (k) => (k === "home" ? "index.html" : k + ".html");
   const PAGE = document.body.dataset.page || "home";
@@ -268,9 +269,30 @@
   });
 
   /* ---------- render this page ---------- */
+  function contact() {
+    return pageHero("Contact", "Contact Us", "Get in touch with the Drone Electronics Laboratory team at IIT (ISM) Dhanbad.") + `
+    <section class="section"><div class="container">
+      <div class="grid grid-2">
+        <div class="card">
+          <h3>Principal Investigator</h3>
+          <p><strong>Prof. Ravi Kumar Gangwar</strong><br>Department of Electronics Engineering<br>IIT (ISM) Dhanbad, Dhanbad - 826004, Jharkhand, India</p>
+          <p><strong>Emails:</strong><br><a href="mailto:ravi@iitism.ac.in">ravi@iitism.ac.in</a><br><a href="mailto:ravi8331@gmail.com">ravi8331@gmail.com</a></p>
+          <p><strong>Sponsor:</strong> Ministry of Electronics and Information Technology (MeitY)<br><strong>Project:</strong> SwaYaan Programme</p>
+        </div>
+        <div class="card">
+          <h3>Lab Location & Team</h3>
+          <p>Drone Electronics Laboratory<br>Department of Electronics Engineering<br>Indian Institute of Technology (Indian School of Mines) Dhanbad</p>
+          <p>For queries regarding drone bootcamps, workshops, UAV research collaboration, or student projects, please reach out via email.</p>
+          <p><a href="team.html" class="btn" style="display:inline-block;margin-top:12px;padding:10px 20px;background:var(--brand);color:#fff;border-radius:6px;text-decoration:none;">View Project Team</a></p>
+        </div>
+      </div>
+    </div></section>`;
+  }
+
   const VIEWS = {
     home: [dronelab, slideshowMount],
     uav: [uav, uavMount], bootcamps: [bootcamps, bootcampsMount], fleet: [fleet, fleetMount], team: [team],
+    contact: [contact],
   };
   const [view, mount] = VIEWS[PAGE] || VIEWS.home;
   document.getElementById("app").innerHTML = view();
