@@ -83,10 +83,8 @@ main:focus { outline: none; }
 .header-inner { display: flex; align-items: center; justify-content: space-between; height: 68px; gap: 16px; }
 .brand { display: flex; align-items: center; gap: 12px; color: var(--ink); }
 .brand:hover { text-decoration: none; }
-.brand-mark {
-  width: 40px; height: 40px; border-radius: 11px; display: grid; place-items: center;
-  background: linear-gradient(135deg, var(--brand), var(--brand-2)); color: #fff;
-  font-family: var(--head); font-weight: 800; font-size: .95rem; letter-spacing: .02em;
+.brand-logo {
+  width: 40px; height: 40px; border-radius: 11px; object-fit: contain; background: var(--surface-2); padding: 2px;
 }
 .brand-text { display: flex; flex-direction: column; line-height: 1.15; white-space: nowrap; }
 .brand-text strong { font-family: var(--head); font-size: 1rem; }
