@@ -47,7 +47,7 @@ TEMPLATE = """<!doctype html>
     <div class="container header-inner">
       <a href="index.html" class="brand">
         <img class="brand-logo" src="assets/images/dronelab/lab-logo.png" alt="Drone Electronics Lab Logo">
-        <span class="brand-text"><strong>Drone Electronics Lab</strong><small>Department of Electronics Engineering, IIT (ISM) Dhanbad</small></span>
+        <span class="brand-text"><strong>Drone Electronics Lab</strong><small>IIT (ISM) Dhanbad</small></span>
       </a>
       <nav class="site-nav" id="site-nav"></nav>
       <div class="header-actions">
