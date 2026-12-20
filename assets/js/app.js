@@ -255,6 +255,7 @@
           <li style="margin-bottom:5px;border:none;"><a href="fleet.html">Fleet & Facilities</a></li>
           <li style="margin-bottom:5px;border:none;"><a href="team.html">Project Team</a></li>
           <li style="margin-bottom:5px;border:none;"><a href="contact.html">Contact</a></li>
+          <li style="margin-bottom:5px;border:none;"><a href="https://digitalaijaz.github.io/Ravi" target="_blank" rel="noopener">Research Website</a></li>
         </ul></div>
       </div>
       <div class="footer-bottom"><span class="fb-copy">&copy; ${new Date().getFullYear()} Prof. Ravi Kumar Gangwar</span><span class="fb-lab">Drone Electronics Lab</span><span class="fb-credit">Website Created by Dr. Mohd Aijaz Siddiqui</span></div>
