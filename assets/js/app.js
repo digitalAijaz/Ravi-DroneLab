@@ -249,13 +249,13 @@
     <div class="container">
       <div class="footer-grid" style="display:flex;justify-content:space-between;align-items:flex-start;flex-wrap:wrap;gap:32px;">
         <div style="flex:1;min-width:280px;"><h4>Prof. Ravi Kumar Gangwar</h4><p style="margin:0;line-height:1.6;">Professor<br>PI, RF & Microwave Research Group<br>and<br>PI, Drone Electronics Lab<br>Department of Electronics Engineering<br>Indian Institute of Technology (Indian School of Mines) Dhanbad<br>Dhanbad - 826004, Jharkhand, India</p></div>
-        <div style="text-align:right;min-width:200px;"><h4>Quick Links</h4><ul style="list-style:none;padding:0;margin:0;border:none;">
-          <li style="margin-bottom:6px;border:none;"><a href="index.html">Home</a></li>
-          <li style="margin-bottom:6px;border:none;"><a href="uav.html">UAV Systems</a></li>
-          <li style="margin-bottom:6px;border:none;"><a href="bootcamps.html">Bootcamps & Workshop</a></li>
-          <li style="margin-bottom:6px;border:none;"><a href="fleet.html">Fleet & Facilities</a></li>
-          <li style="margin-bottom:6px;border:none;"><a href="team.html">Project Team</a></li>
-          <li style="margin-bottom:6px;border:none;"><a href="contact.html">Contact</a></li>
+        <div style="min-width:200px;"><h4>Quick Links</h4><ul style="list-style:none;padding:0;margin:0;border:none;">
+          <li style="margin-bottom:12px;border:none;"><a href="index.html">Home</a></li>
+          <li style="margin-bottom:12px;border:none;"><a href="uav.html">UAV Systems</a></li>
+          <li style="margin-bottom:12px;border:none;"><a href="bootcamps.html">Bootcamps & Workshop</a></li>
+          <li style="margin-bottom:12px;border:none;"><a href="fleet.html">Fleet & Facilities</a></li>
+          <li style="margin-bottom:12px;border:none;"><a href="team.html">Project Team</a></li>
+          <li style="margin-bottom:12px;border:none;"><a href="contact.html">Contact</a></li>
         </ul></div>
       </div>
       <div class="footer-bottom"><span>&copy; ${new Date().getFullYear()} Prof. Ravi Kumar Gangwar</span><span>Drone Electronics Lab</span><span>Website Created by Dr. Mohd Aijaz Siddiqui</span></div>
