@@ -279,29 +279,38 @@
     return pageHero("Contact", "Contact Us", "Get in touch with the Drone Electronics Laboratory team at IIT (ISM) Dhanbad.") + `
     <section class="section"><div class="container">
       <div class="grid grid-2">
-        <div class="card">
-          <h3 class="contact-heading">For collaboration:</h3>
-          <h4 style="margin-top:4px;margin-bottom:8px;font-size:1.15rem;font-weight:700;">Prof. Ravi Kumar Gangwar</h4>
-          <p style="margin-bottom:8px;color:var(--muted);"><strong>Professor</strong><br>Department of Electronics Engineering<br>Indian Institute of Technology (Indian School of Mines) Dhanbad<br>Dhanbad-826004, Jharkhand, India</p>
-          <p class="contact-row">${phone}<span>Contact: <a href="tel:+919771457994">+91-9771457994</a></span></p>
-          <p class="contact-row">${mail}<span>Email ID: <a href="mailto:ravi@iitism.ac.in">ravi@iitism.ac.in</a>, <a href="mailto:ravi8331@gmail.com">ravi8331@gmail.com</a></span></p>
+        <div class="card contact-card">
+          <p class="contact-purpose">For collaboration</p>
+          <h3 class="contact-name">Prof. Ravi Kumar Gangwar</h3>
+          <p class="contact-role"><strong>Professor</strong><br>Department of Electronics Engineering<br>Indian Institute of Technology (Indian School of Mines) Dhanbad<br>Dhanbad-826004, Jharkhand, India</p>
+          <div class="contact-links">
+            <p class="contact-row">${phone}<span><span class="contact-label">Phone</span><a href="tel:+919771457994">+91-9771457994</a></span></p>
+            <p class="contact-row">${mail}<span><span class="contact-label">Email</span><a href="mailto:ravi@iitism.ac.in">ravi@iitism.ac.in</a><br><a href="mailto:ravi8331@gmail.com">ravi8331@gmail.com</a></span></p>
+          </div>
         </div>
-        <div class="card">
-          <h3 class="contact-heading">For internship opportunities:</h3>
-          <h4 style="margin-top:4px;margin-bottom:8px;font-size:1.15rem;font-weight:700;">Dr. Mohd Aijaz Siddiqui</h4>
-          <p style="margin-bottom:8px;color:var(--muted);"><strong>Project Leader, MeitY SwaYaan Project</strong><br>Department of Electronics Engineering<br>Indian Institute of Technology (Indian School of Mines) Dhanbad<br>Dhanbad-826004, Jharkhand, India</p>
-          <p class="contact-row">${phone}<span>Contact: <a href="tel:+919473521961">+91-9473521961</a></span></p>
-          <p class="contact-row">${mail}<span>Email ID: <a href="mailto:aijaz@iitism.ac.in">aijaz@iitism.ac.in</a></span></p>
+
+        <div class="card contact-card">
+          <p class="contact-purpose">For internship opportunities</p>
+          <h3 class="contact-name">Dr. Mohd Aijaz Siddiqui</h3>
+          <p class="contact-role"><strong>Project Leader, MeitY SwaYaan Project</strong><br>Department of Electronics Engineering<br>Indian Institute of Technology (Indian School of Mines) Dhanbad<br>Dhanbad-826004, Jharkhand, India</p>
+          <div class="contact-links">
+            <p class="contact-row">${phone}<span><span class="contact-label">Phone</span><a href="tel:+919473521961">+91-9473521961</a></span></p>
+            <p class="contact-row">${mail}<span><span class="contact-label">Email</span><a href="mailto:aijaz@iitism.ac.in">aijaz@iitism.ac.in</a></span></p>
+          </div>
         </div>
-        <div class="card">
-          <h3 class="contact-heading">Lab Address</h3>
-          <p class="contact-row" style="margin-bottom:0;">
+
+        <div class="card contact-card">
+          <p class="contact-purpose">Visit the lab</p>
+          <h3 class="contact-name">Lab Address</h3>
+          <p class="contact-row" style="margin-top:10px;">
             ${pin}
             <span><strong>Drone Electronics Laboratory</strong><br>Room Number 636, Academic Complex<br>Department of Electronics Engineering<br>Indian Institute of Technology (Indian School of Mines) Dhanbad<br>Dhanbad-826004, Jharkhand, India</span>
           </p>
         </div>
-        <div class="card">
-          <h3 class="contact-heading">Direction to Reach</h3>
+
+        <div class="card contact-card">
+          <p class="contact-purpose">Find us on map</p>
+          <h3 class="contact-name">Direction to Reach</h3>
           <div class="map-frame">
             <iframe title="Drone Electronics Lab Map" loading="lazy" allowfullscreen src="https://maps.google.com/maps?q=23.811776633949968,86.44058726198027&z=17&output=embed"></iframe>
           </div>
