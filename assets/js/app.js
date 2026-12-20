@@ -310,3 +310,11 @@
       </div>
     </div></section>`;
   }
+  const VIEWS = {
+    home: [dronelab, slideshowMount],
+    uav: [uav, uavMount], bootcamps: [bootcamps, bootcampsMount], fleet: [fleet, fleetMount], team: [team], contact: [contact],
+  };
+  const [view, mount] = VIEWS[PAGE] || VIEWS.home;
+  document.getElementById("app").innerHTML = view();
+  if (mount) mount();
+})();
