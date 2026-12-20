@@ -243,14 +243,19 @@
     play();
   }
 
-  /* ---------- footer ---------- */  document.getElementById("footer").innerHTML = `
+  /* ---------- footer ---------- */
+  document.getElementById("footer").innerHTML = `
     <div class="container">
       <div class="footer-grid">
         <div><h4>Prof. Ravi Kumar Gangwar</h4><p>${esc(P.designation)}</p><p style="margin:0">${esc(P.address)}</p></div>
         <div><h4>Drone Lab</h4><ul>${P.emails.map((e) => `<li><a href="mailto:${esc(e)}">${esc(e)}</a></li>`).join("")}</ul></div>
-        <div><h4>Profiles</h4><ul>
-          <li><a href="${esc(P.links.linkedin)}" target="_blank" rel="noopener">LinkedIn</a></li>
-          <li><a href="${esc(P.links.cv_pdf)}" target="_blank" rel="noopener">Curriculum Vitae (PDF)</a></li>
+        <div><h4>Quick Links</h4><ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="uav.html">UAV Systems</a></li>
+          <li><a href="bootcamps.html">Bootcamps & Workshop</a></li>
+          <li><a href="fleet.html">Fleet & Facilities</a></li>
+          <li><a href="team.html">Project Team</a></li>
+          <li><a href="contact.html">Contact</a></li>
         </ul></div>
       </div>
       <div class="footer-bottom"><span>&copy; ${new Date().getFullYear()} Prof. Ravi Kumar Gangwar</span><span>Website Created by Dr. Mohd Aijaz Siddiqui</span></div>
