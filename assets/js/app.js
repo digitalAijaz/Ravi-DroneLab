@@ -295,7 +295,7 @@
           <p class="contact-role"><strong>Project Leader, MeitY SwaYaan Project</strong><br>Department of Electronics Engineering<br>Indian Institute of Technology (Indian School of Mines) Dhanbad<br>Dhanbad-826004, Jharkhand, India</p>
           <div class="contact-links">
             <p class="contact-row">${phone}<span><span class="contact-label">Phone</span><a href="tel:+919473521961">+91-9473521961</a></span></p>
-            <p class="contact-row">${mail}<span><span class="contact-label">Email</span><a href="mailto:aijaz@iitism.ac.in">aijaz@iitism.ac.in</a></span></p>
+            <p class="contact-row">${mail}<span><span class="contact-label">Email</span><a href="mailto:25pr0161@iitism.ac.in">25pr0161@iitism.ac.in</a><br><a href="mailto:aijaz@iisc.ac.in">aijaz@iisc.ac.in</a></span></p>
           </div>
         </div>
 
