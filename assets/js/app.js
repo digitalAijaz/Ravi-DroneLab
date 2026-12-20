@@ -258,7 +258,7 @@
           <li style="margin-bottom:5px;border:none;"><a href="contact.html">Contact</a></li>
         </ul></div>
       </div>
-      <div class="footer-bottom"><span>&copy; ${new Date().getFullYear()} Prof. Ravi Kumar Gangwar</span><span>Drone Electronics Lab</span><span>Website Created by Dr. Mohd Aijaz Siddiqui</span></div>
+      <div class="footer-bottom"><span style="color:#d4cfec;">&copy; ${new Date().getFullYear()} Prof. Ravi Kumar Gangwar</span><span style="color:#a594ff;font-weight:600;">Drone Electronics Lab</span><span style="color:#7ee787;">Website Created by Dr. Mohd Aijaz Siddiqui</span></div>
     </div>`;
 
   /* ---------- lightbox ---------- */
