@@ -229,37 +229,6 @@ main:focus { outline: none; }
 .section-head { max-width: 720px; margin-bottom: 32px; }
 .section-head p { color: var(--muted); }
 
-/* TEMP page color comparison */
-body[data-page="home"] {
-  --navy: #2a163f;
-  --glow-1: rgba(168, 85, 247, .42);
-  --glow-2: rgba(255, 122, 89, .28);
-}
-body[data-page="uav"] {
-  --navy: #1d1a27;
-  --glow-1: rgba(139, 92, 246, .34);
-  --glow-2: rgba(255, 122, 89, .22);
-}
-body[data-page="bootcamps"] {
-  --navy: #2b1420;
-  --glow-1: rgba(244, 114, 182, .22);
-  --glow-2: rgba(255, 122, 89, .28);
-}
-body[data-page="fleet"] {
-  --navy: #183235;
-  --glow-1: rgba(45, 212, 191, .20);
-  --glow-2: rgba(251, 191, 36, .18);
-}
-body[data-page="team"] {
-  --navy: #183235;
-  --glow-1: rgba(45, 212, 191, .20);
-  --glow-2: rgba(251, 191, 36, .18);
-}
-body[data-page="contact"] {
-  --navy: #102a2f;
-  --glow-1: rgba(34, 211, 238, .18);
-  --glow-2: rgba(255, 122, 89, .20);
-}
 .page-hero {
   position: relative; overflow: hidden;
   background:
