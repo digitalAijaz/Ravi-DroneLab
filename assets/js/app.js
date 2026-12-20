@@ -259,7 +259,7 @@
           <li style="margin-bottom:5px;border:none;"><a href="https://digitalaijaz.github.io/Ravi" target="_blank" rel="noopener">Research Website</a></li>
         </ul></div>
       </div>
-      <div class="footer-bottom"><span class="fb-copy">&copy; ${new Date().getFullYear()} Prof. Ravi Kumar Gangwar</span><span class="fb-lab">Drone Electronics Lab</span><span class="fb-credit">Website Created by Dr. Mohd Aijaz Siddiqui</span></div>
+      <div class="footer-bottom"><span class="fb-copy">&copy; <a href="https://www.linkedin.com/in/ravi-kumar-gangwar-47b9aa5/" target="_blank" rel="noopener">Prof. Ravi Kumar Gangwar</a> (${new Date().getFullYear()})</span><span class="fb-lab">Drone Electronics Lab</span><span class="fb-credit">Created by <a href="https://www.linkedin.com/in/eraijaz/" target="_blank" rel="noopener">Dr. Mohd Aijaz Siddiqui</a></span></div>
     </div>`;
 
   /* ---------- lightbox ---------- */
