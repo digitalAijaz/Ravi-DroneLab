@@ -275,6 +275,7 @@
   function contact() {
     const phone = '<svg class="contact-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>';
     const mail = '<svg class="contact-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>';
+    const pin = '<svg class="contact-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>';
     return pageHero("Contact", "Contact Us", "Get in touch with the Drone Electronics Laboratory team at IIT (ISM) Dhanbad.") + `
     <section class="section"><div class="container">
       <div class="grid grid-2">
@@ -284,8 +285,9 @@
           <p style="margin-bottom:8px;color:var(--muted);"><strong>Professor</strong><br>Department of Electronics Engineering<br>Indian Institute of Technology (Indian School of Mines) Dhanbad<br>Dhanbad-826004, Jharkhand, India</p>
           <p class="contact-row">${phone}<span>Contact: <a href="tel:+919771457994">+91-9771457994</a></span></p>
           <p class="contact-row">${mail}<span>Email ID: <a href="mailto:ravi@iitism.ac.in">ravi@iitism.ac.in</a>, <a href="mailto:ravi8331@gmail.com">ravi8331@gmail.com</a></span></p>
-
-          <h3 class="contact-heading space-top">For internship opportunities:</h3>
+        </div>
+        <div class="card">
+          <h3 class="contact-heading">For internship opportunities:</h3>
           <h4 style="margin-top:4px;margin-bottom:8px;font-size:1.15rem;font-weight:700;">Dr. Mohd Aijaz Siddiqui</h4>
           <p style="margin-bottom:8px;color:var(--muted);"><strong>Project Leader, MeitY SwaYaan Project</strong><br>Department of Electronics Engineering<br>Indian Institute of Technology (Indian School of Mines) Dhanbad<br>Dhanbad-826004, Jharkhand, India</p>
           <p class="contact-row">${phone}<span>Contact: <a href="tel:+919473521961">+91-9473521961</a></span></p>
@@ -293,11 +295,13 @@
         </div>
         <div class="card">
           <h3 class="contact-heading">Lab Address</h3>
-          <p class="contact-row" style="margin-bottom:12px;">
-            <svg class="contact-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+          <p class="contact-row" style="margin-bottom:0;">
+            ${pin}
             <span><strong>Drone Electronics Laboratory</strong><br>Room Number 636, Academic Complex<br>Department of Electronics Engineering<br>Indian Institute of Technology (Indian School of Mines) Dhanbad<br>Dhanbad-826004, Jharkhand, India</span>
           </p>
-          <h3 class="contact-heading space-top">Direction</h3>
+        </div>
+        <div class="card">
+          <h3 class="contact-heading">Direction to Reach</h3>
           <div class="map-frame">
             <iframe title="Drone Electronics Lab Map" loading="lazy" allowfullscreen src="https://maps.google.com/maps?q=23.811776633949968,86.44058726198027&z=17&output=embed"></iframe>
           </div>
