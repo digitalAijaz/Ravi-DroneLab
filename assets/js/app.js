@@ -247,8 +247,7 @@
   document.getElementById("footer").innerHTML = `
     <div class="container">
       <div class="footer-grid">
-        <div><h4>Prof. Ravi Kumar Gangwar</h4><p>${esc(P.designation)}</p><p style="margin:0">${esc(P.address)}</p></div>
-        <div><h4>Drone Lab</h4><ul>${P.emails.map((e) => `<li><a href="mailto:${esc(e)}">${esc(e)}</a></li>`).join("")}</ul></div>
+        <div><h4>Prof. Ravi Kumar Gangwar</h4><p>Professor<br>PI, RF & Microwave Research Group<br>and<br>PI, Drone Electronics Lab<br>Department of Electronics Engineering<br>Indian Institute of Technology (Indian School of Mines) Dhanbad<br>Dhanbad - 826004, Jharkhand, India</p></div>
         <div><h4>Quick Links</h4><ul>
           <li><a href="index.html">Home</a></li>
           <li><a href="uav.html">UAV Systems</a></li>
@@ -258,7 +257,7 @@
           <li><a href="contact.html">Contact</a></li>
         </ul></div>
       </div>
-      <div class="footer-bottom"><span>&copy; ${new Date().getFullYear()} Prof. Ravi Kumar Gangwar</span><span>Website Created by Dr. Mohd Aijaz Siddiqui</span></div>
+      <div class="footer-bottom"><span>&copy; ${new Date().getFullYear()} Prof. Ravi Kumar Gangwar</span><span>Drone Electronics Lab</span><span>Website Created by Dr. Mohd Aijaz Siddiqui</span></div>
     </div>`;
 
   /* ---------- lightbox ---------- */
