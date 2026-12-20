@@ -133,6 +133,7 @@
         ? { ...f, project: "Professor, Department of Electronics Engineering", image: D.images.profile, email: P.emails[0], linkedin: P.links.linkedin, cv: P.links.cv_pdf } : f)), "Faculty", "pi"],
       ["Project Staff", [...(D.group && D.group.current_members && D.group.current_members.project_staff || []), ...L.team.staff], "Project Staff", "staff"],
       ["Interns", L.team.interns, "Intern", "intern"],
+      ["Past Interns", L.team.past_interns || [], "Intern", "past"],
       ["Former Project Staff", L.team.former, "Project Staff", "past"],
     ];
     sections.forEach((sec) => { sec[1] = sec[1].map((m) => (L.team.photos[m.name] ? { ...m, image: L.team.photos[m.name] } : m)); });
