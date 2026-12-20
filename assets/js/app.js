@@ -54,7 +54,6 @@
 
   const pageHero = (eyebrow, title, sub) => `
     <section class="page-hero"><div class="container fade-in">
-      <div class="eyebrow">${esc(eyebrow)}</div>
       <h1>${esc(title)}</h1>
       ${sub ? `<p>${esc(sub)}</p>` : ""}
     </div></section>`;
@@ -103,7 +102,7 @@
   function dronelab() {
     return pageHero("Drone Lab", "Drone Electronics Lab", "Department of Electronics Engineering, IIT (ISM) Dhanbad") + `
     <section class="section"><div class="container">
-      <div class="card"><div class="dl-intro"><img src="${esc(img("assets/images/dronelab/lab-logo.png"))}" alt="Drone Electronics Lab logo"><p style="margin:0;text-align:justify">${esc(L.intro)}</p></div>
+      <div class="card"><div class="dl-intro"><img src="${esc(img("assets/images/dronelab/lab-logo.png"))}" alt="Drone Electronics Lab logo"><p style="margin:0">${esc(L.intro)}</p></div>
         <div class="kv kv3">${L.facts.map(([k, v]) => `<div><span>${esc(k)}</span><b>${esc(v)}</b></div>`).join("")}</div></div>
       <div class="dl-stats">${L.stats.map(([n, l]) => `<div class="card"><b>${esc(n)}</b><span>${esc(l)}</span></div>`).join("")}</div>
       <div class="slideshow" style="margin-top:24px" aria-roledescription="carousel">
@@ -141,7 +140,7 @@
     <section class="section"><div class="container">
       ${sections.filter((x) => x[1].length).map(([title, arr, role, tone]) => `<div class="grp grp-${tone}">
         <div class="group-title"><h3>${title}</h3><span class="badge">${arr.length}</span></div>
-        <div class="grid grid-4">${arr.map((m) => `<div class="card person card-hover">${avatar(m.name, m.image)}<h4>${esc(m.name)}</h4><div class="meta">${esc(m.role || role)}</div>${m.project ? `<div class="meta">${esc(m.project)}</div>` : ""}${m.joined ? `<div class="meta">Joined ${esc(m.joined)}</div>` : ""}${m.website ? `<a class="person-link" href="${esc(m.website)}" target="_blank" rel="noopener">Website ↗</a>` : ""}${personIcons(m)}</div>`).join("")}</div></div>`).join("")}
+        <div class="grid grid-3">${arr.map((m) => `<div class="card person card-hover">${avatar(m.name, m.image)}<h4>${esc(m.name)}</h4><div class="meta">${esc(m.role || role)}</div>${m.project ? `<div class="meta">${esc(m.project)}</div>` : ""}${m.joined ? `<div class="meta">Joined ${esc(m.joined)}</div>` : ""}${m.website ? `<a class="person-link" href="${esc(m.website)}" target="_blank" rel="noopener">Website ↗</a>` : ""}${personIcons(m)}</div>`).join("")}</div></div>`).join("")}
     </div></section>`;
   }
 
@@ -190,7 +189,7 @@
     <section class="section alt"><div class="container">
       <div class="group-title"><h3>Facilities</h3></div>
       <div class="grid grid-3">
-        ${L.facilities.map((f) => `<div class="card fleet-card"><div class="fleet-img"><img src="${esc(img(f.image))}" alt="${esc(f.name)}" loading="lazy" class="on"></div><h4>${esc(f.name)}</h4></div>`).join("")}
+        ${L.facilities.map((f) => `<div class="card fleet-card equip-card"><div class="fleet-img"><img src="${esc(img(f.image))}" alt="${esc(f.name)}" loading="lazy" class="on"></div><h4>${esc(f.name)}</h4></div>`).join("")}
       </div>
     </div></section>`;
   }
@@ -210,7 +209,7 @@
             : `<img src="${esc(img(s.src))}" alt="${esc(s.alt)}" loading="lazy">`}</figure>`).join("")}</div>
           <div class="uav-bar${p.slides.length > 1 ? "" : " single"}"><button class="ss-nav-s" data-dir="-1" aria-label="Previous">&#8249;</button><p class="uav-cap">${esc(p.slides[0].caption)}</p><span class="uav-count">1 / ${p.slides.length}</span><button class="ss-nav-s" data-dir="1" aria-label="Next">&#8250;</button></div>
         </div>
-        <p style="margin:0;text-align:justify">${esc(p.desc)}</p>
+        <p class="uav-desc">${esc(p.desc)}</p>
         ${p.tags.length ? `<ul class="chips" style="margin:0">${p.tags.map((x) => `<li class="chip">${esc(x)}</li>`).join("")}</ul>` : ""}
       </article>`).join("")}
     </div></div></section>`;
@@ -273,44 +272,36 @@
   });
 
   /* ---------- render this page ---------- */
-  function contact() {    return pageHero("Contact", "Contact Us", "Get in touch with the Drone Electronics Laboratory team at IIT (ISM) Dhanbad.") + `
+  function contact() {
+    const phone = '<svg class="contact-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>';
+    const mail = '<svg class="contact-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>';
+    return pageHero("Contact", "Contact Us", "Get in touch with the Drone Electronics Laboratory team at IIT (ISM) Dhanbad.") + `
     <section class="section"><div class="container">
       <div class="grid grid-2">
         <div class="card">
-          <h3 style="margin-top:0;margin-bottom:8px;font-size:1.25rem;font-weight:700;color:var(--ink);">For collaboration:</h3>
+          <h3 class="contact-heading">For collaboration:</h3>
           <h4 style="margin-top:4px;margin-bottom:8px;font-size:1.15rem;font-weight:700;">Prof. Ravi Kumar Gangwar</h4>
           <p style="margin-bottom:8px;color:var(--muted);"><strong>Professor</strong><br>Department of Electronics Engineering<br>Indian Institute of Technology (Indian School of Mines) Dhanbad<br>Dhanbad-826004, Jharkhand, India</p>
-          <p style="display:flex;align-items:flex-start;gap:8px;margin:6px 0;">
-            <svg style="width:18px;height:18px;flex-shrink:0;margin-top:2px;color:var(--brand);" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
-            <span>Contact: <a href="tel:+919771457994">+91-9771457994</a></span>
-          </p>
-          <p style="display:flex;align-items:flex-start;gap:8px;margin:6px 0;">
-            <svg style="width:18px;height:18px;flex-shrink:0;margin-top:2px;color:var(--brand);" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
-            <span>Email ID: <a href="mailto:ravi@iitism.ac.in">ravi@iitism.ac.in</a>, <a href="mailto:ravi8331@gmail.com">ravi8331@gmail.com</a></span>
-          </p>
+          <p class="contact-row">${phone}<span>Contact: <a href="tel:+919771457994">+91-9771457994</a></span></p>
+          <p class="contact-row">${mail}<span>Email ID: <a href="mailto:ravi@iitism.ac.in">ravi@iitism.ac.in</a>, <a href="mailto:ravi8331@gmail.com">ravi8331@gmail.com</a></span></p>
 
-          <h3 style="margin-top:28px;margin-bottom:8px;font-size:1.25rem;font-weight:700;color:var(--ink);">For internship opportunities:</h3>
+          <h3 class="contact-heading space-top">For internship opportunities:</h3>
           <h4 style="margin-top:4px;margin-bottom:8px;font-size:1.15rem;font-weight:700;">Dr. Mohd Aijaz Siddiqui</h4>
           <p style="margin-bottom:8px;color:var(--muted);"><strong>Project Leader, MeitY SwaYaan Project</strong><br>Department of Electronics Engineering<br>Indian Institute of Technology (Indian School of Mines) Dhanbad<br>Dhanbad-826004, Jharkhand, India</p>
-          <p style="display:flex;align-items:flex-start;gap:8px;margin:6px 0;">
-            <svg style="width:18px;height:18px;flex-shrink:0;margin-top:2px;color:var(--brand);" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
-            <span>Contact: <a href="tel:+919473521961">+91-9473521961</a></span>
-          </p>
-          <p style="display:flex;align-items:flex-start;gap:8px;margin:6px 0;">
-            <svg style="width:18px;height:18px;flex-shrink:0;margin-top:2px;color:var(--brand);" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
-            <span>Email ID: <a href="mailto:aijaz@iitism.ac.in">aijaz@iitism.ac.in</a></span>
-          </p>
+          <p class="contact-row">${phone}<span>Contact: <a href="tel:+919473521961">+91-9473521961</a></span></p>
+          <p class="contact-row">${mail}<span>Email ID: <a href="mailto:aijaz@iitism.ac.in">aijaz@iitism.ac.in</a></span></p>
         </div>
         <div class="card">
-          <h3 style="margin-top:0;margin-bottom:8px;font-size:1.25rem;font-weight:700;color:var(--ink);">Lab Address</h3>
-          <p style="display:flex;align-items:flex-start;gap:8px;margin-bottom:12px;">
-            <svg style="width:18px;height:18px;flex-shrink:0;margin-top:2px;color:var(--brand);" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+          <h3 class="contact-heading">Lab Address</h3>
+          <p class="contact-row" style="margin-bottom:12px;">
+            <svg class="contact-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
             <span><strong>Drone Electronics Laboratory</strong><br>Room Number 636, Academic Complex<br>Department of Electronics Engineering<br>Indian Institute of Technology (Indian School of Mines) Dhanbad<br>Dhanbad-826004, Jharkhand, India</span>
           </p>
-          <h3 style="margin-top:24px;margin-bottom:8px;font-size:1.25rem;font-weight:700;color:var(--ink);">Direction</h3>
-          <div style="margin-top:12px; border-radius:8px; overflow:hidden; border:1px solid var(--line);">
-            <iframe title="Drone Electronics Lab Map" width="100%" height="250" style="border:0;" loading="lazy" allowfullscreen src="https://maps.google.com/maps?q=23.811776633949968,86.44058726198027&z=17&output=embed"></iframe>
+          <h3 class="contact-heading space-top">Direction</h3>
+          <div class="map-frame">
+            <iframe title="Drone Electronics Lab Map" loading="lazy" allowfullscreen src="https://maps.google.com/maps?q=23.811776633949968,86.44058726198027&z=17&output=embed"></iframe>
           </div>
+          <a class="map-link" href="https://maps.google.com/?q=23.811776633949968,86.44058726198027" target="_blank" rel="noopener">Open in Google Maps &nearr;</a>
         </div>
       </div>
     </div></section>`;
