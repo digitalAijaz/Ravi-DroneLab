@@ -887,6 +887,34 @@
     "cv": "cv.html?id=vinay"
    }
   ],
+  "nidar_team": [
+   {
+    "name": "Pratap Sing",
+    "joined": "2026",
+    "image": "assets/images/team/pratap-sing.jpg",
+    "role": "Student",
+    "project": "Assembly/Customization of Drones for Agricultural Applications (2027)",
+    "email": "pratapsing2002@gmail.com",
+    "linkedin": "https://www.linkedin.com/in/pratap-sing-096a79240",
+    "website": "https://scholar.google.com/citations?user=K1eMAz4AAAAJ&hl=en",
+    "bio": "Pratap Sing completed his B.Tech in Electronics and Communication Engineering from the National Institute of Technology, Silchar and is pursuing M.Tech in VLSI Design at Indian Institute of Technology (ISM), Dhanbad. Alongside his interests in semiconductor devices, nanoelectronics, and VLSI technology, his work in drone technology spans assembling agricultural drones and building autonomous indoor search-and-rescue drones capable of mapping collapsed structures and locating survivors.",
+    "education": [
+     "M.Tech, VLSI Design, IIT (ISM) Dhanbad | 2027",
+     "B.Tech, Electronics and Communication Engineering, NIT Silchar | 2025"
+    ],
+    "skills": [
+     "Verilog HDL",
+     "FPGA Implementation",
+     "Cadence Virtuoso",
+     "Arduino",
+     "ESP32",
+     "ESP32-C3 Super Mini",
+     "Adafruit MLX90632",
+     "I²C and UART",
+     "BLE"
+    ]
+   }
+  ],
   "past_interns": [
    {
     "name": "Aditya Raj",
@@ -909,6 +937,7 @@
    "Jogesh Nammi": "assets/images/team/jogesh.jpg",
    "Md. Kaif Nezami": "assets/images/team/kaif.jpg",
    "Vinay Singh": "assets/images/team/vinay.jpg",
+   "Pratap Sing": "assets/images/team/pratap-sing.jpg",
    "Aditya Raj": "assets/images/team/aditya-raj.jpg"
   }
  },
