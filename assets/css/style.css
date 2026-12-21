@@ -271,6 +271,44 @@ main:focus { outline: none; }
 .hero-drone-play::before {
   content: ""; border-block: 5px solid transparent; border-left: 8px solid currentColor;
 }
+.home-flight {
+  position: relative; display: grid; align-items: center; justify-items: center; justify-self: center;
+  width: min(100%, 460px); aspect-ratio: 2.1;
+}
+.home-flight:has(.hero-flowchart[hidden])::before {
+  content: ""; position: absolute; inset: auto 13% 12%; height: 24%;
+  border: 1px solid var(--hero-dots); border-radius: 50%;
+  background: radial-gradient(ellipse, var(--hero-dots), transparent 72%);
+  box-shadow: 0 0 0 8px var(--hero-dots);
+}
+.home-airframe { position: absolute; left: 24%; bottom: 16%; width: 52%; pointer-events: none; }
+.home-airframe img { width: 100%; height: auto; filter: drop-shadow(0 10px 9px rgba(10, 45, 77, .22)); }
+.home-rotor {
+  position: absolute; width: 30%; aspect-ratio: 1; translate: -50% -50%;
+  background: radial-gradient(circle, #9faeb8 0 5%, #233440 6% 8%, transparent 9%);
+}
+.home-rotor:nth-of-type(1) { left: 14.1%; top: 7.8%; --rotor-angle: 64deg; }
+.home-rotor:nth-of-type(2) { left: 86.1%; top: 7.8%; --rotor-angle: 109deg; }
+.home-rotor:nth-of-type(3) { left: 9.6%; top: 70.9%; --rotor-angle: 39deg; }
+.home-rotor:nth-of-type(4) { left: 90.6%; top: 70.9%; --rotor-angle: 131deg; }
+.home-rotor::before, .home-rotor::after {
+  content: ""; position: absolute; inset: 4% 44% 50%; transform-origin: center bottom;
+  border-radius: 72% 18% 80% 12%;
+  background: linear-gradient(#0e817c 0 14%, #2a3945 15% 64%, #52606c);
+}
+.home-rotor::before { transform: rotate(var(--rotor-angle, 30deg)); }
+.home-rotor::after { transform: rotate(calc(var(--rotor-angle, 30deg) + 180deg)); }
+.hero-flowchart {
+  position: relative; display: block; width: 100%; overflow: hidden;
+  border: 1px solid var(--line); border-radius: var(--radius-sm);
+  background: var(--surface); box-shadow: var(--shadow);
+}
+.hero-flowchart[hidden] { display: none; }
+.hero-flowchart img { width: 100%; height: auto; }
+.hero-flowchart span {
+  display: block; padding: 8px 12px; border-top: 1px solid var(--line);
+  font-size: .85rem; font-weight: 650; text-align: right;
+}
 @media (max-width: 700px) {
   .page-hero--flight .container { grid-template-columns: minmax(0, 1fr); gap: 18px; }
   .hero-drone { width: min(75%, 260px); }
