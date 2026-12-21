@@ -55,88 +55,17 @@
     return a.length ? `<div class="person-icons">${a.join("")}</div>` : "";
   };
 
-  const homeFlightStage = `
-    <div class="home-flight">
-      <div class="home-airframe" aria-hidden="true" hidden>
-        <img src="assets/images/dronelab/hero-takeoff.webp" alt="">
-        <span class="home-rotor"></span>
-        <span class="home-rotor home-rotor--reverse"></span>
-        <span class="home-rotor home-rotor--reverse"></span>
-        <span class="home-rotor"></span>
-      </div>
-      <a class="hero-flowchart" href="assets/images/dronelab/flight-control-telemetry.webp" aria-label="View the full flight control and telemetry diagram">
-        <img src="assets/images/dronelab/flight-control-telemetry.webp" width="1608" height="520"
-          alt="Pilot commands and sensor readings flow to the flight controller, which commands the motors through speed controllers and exchanges flight data with the ground station via the telemetry radio.">
-        <span>View full diagram</span>
-      </a>
-    </div>`;
-
-  const pageHero = (title, sub, flight) => `
-    <section class="page-hero${flight ? " page-hero--flight" : ""}"><div class="container fade-in">
+  const pageHero = (title, sub, showDrone = false) => `
+    <section class="page-hero${showDrone ? " page-hero--flight" : ""}"><div class="container fade-in">
       <div>
         <h1>${esc(title)}</h1>
         ${sub ? `<p>${esc(sub)}</p>` : ""}
-        ${flight === "pass" ? '<button class="btn btn-outline hero-drone-play" type="button" hidden>Play drone animation</button>' : ""}
+        ${showDrone ? '<button class="btn btn-outline hero-drone-play" type="button" hidden>Play drone animation</button>' : ""}
       </div>
-      ${flight === "departure" ? homeFlightStage : ""}
-      ${flight === "pass" ? `<div class="hero-drone hero-drone--pass" aria-hidden="true">
+      ${showDrone ? `<div class="hero-drone hero-drone--pass" aria-hidden="true">
         <img src="assets/images/dronelab/hero-quadcopter.webp" width="920" height="460" alt="">
       </div>` : ""}
     </div></section>`;
-
-  function homeFlightMount() {
-    const stage = document.querySelector(".home-flight");
-    if (!stage) return;
-    const airframe = stage.querySelector(".home-airframe");
-    const image = airframe.querySelector("img");
-    const chart = stage.querySelector(".hero-flowchart");
-    const reduceMotion = matchMedia("(prefers-reduced-motion: reduce)");
-    if (reduceMotion.matches || !airframe.animate) return;
-
-    airframe.hidden = false;
-    chart.hidden = true;
-
-    const animations = [];
-    const revealChart = () => {
-      if (!chart.hidden) return;
-      airframe.hidden = true;
-      chart.hidden = false;
-      animations.forEach((animation) => animation.cancel());
-      if (!reduceMotion.matches) chart.animate([
-        { opacity: 0, transform: "translateY(8px)" },
-        { opacity: 1, transform: "translateY(0)" },
-      ], { duration: 300, easing: "ease-out" });
-    };
-
-    reduceMotion.addEventListener("change", ({ matches }) => {
-      if (matches) revealChart();
-    });
-    image.decode().then(() => {
-      if (airframe.hidden) return;
-      const { left, width } = airframe.getBoundingClientRect();
-      const exitX = window.innerWidth - left + width * .35;
-      const exitY = -Math.max(220, stage.clientHeight);
-      const duration = 3400;
-      const flight = airframe.animate([
-        { offset: 0, transform: "none" },
-        { offset: .27, transform: "none", easing: "ease-out" },
-        { offset: .61, transform: "translate(12px, -42%) rotate(-5deg)", easing: "ease-in" },
-        { offset: 1, transform: `translate(${exitX}px, ${exitY}px) rotate(12deg)` },
-      ], { duration, fill: "forwards" });
-      animations.push(flight);
-
-      airframe.querySelectorAll(".home-rotor").forEach((rotor) => {
-        const direction = rotor.classList.contains("home-rotor--reverse") ? -1 : 1;
-        animations.push(rotor.animate([
-          { offset: 0, transform: "rotate(0deg)" },
-          { offset: .19, transform: "rotate(0deg)", easing: "ease-in" },
-          { offset: .43, transform: `rotate(${direction * 430}deg)` },
-          { offset: 1, transform: `rotate(${direction * 3150}deg)` },
-        ], { duration, fill: "forwards" }));
-      });
-      flight.addEventListener("finish", revealChart);
-    }).catch(revealChart);
-  }
 
   function droneMount() {
     const stage = document.querySelector(".hero-drone");
@@ -211,7 +140,7 @@
   const box = (title, arr) => `<div class="card"><h3>${title}</h3><ul class="list-clean">${arr.map(row).join("")}</ul></div>`;
 
   function dronelab() {
-    return pageHero("Drone Electronics Lab", "Department of Electronics Engineering, IIT (ISM) Dhanbad", "departure") + `
+    return pageHero("Drone Electronics Lab", "Department of Electronics Engineering, IIT (ISM) Dhanbad") + `
     <section class="section dl-home"><div class="container">
       <div class="dl-overview">
         <div class="card">
@@ -316,7 +245,7 @@
   }
 
   function uav() {
-    return pageHero("UAV Systems", U.intro, "pass") + `
+    return pageHero("UAV Systems", U.intro, true) + `
     <section class="section"><div class="container"><div class="grid grid-2">
       ${U.projects.map((p) => `<article class="card uav-card">
         <h3>${esc(p.title)}${p.status ? ` <span class="badge warn dot" style="margin-left:6px;vertical-align:middle">${esc(p.status)}</span>` : ""}</h3>
@@ -476,7 +405,6 @@
   };
   const [view, mount] = VIEWS[PAGE] || VIEWS.home;
   document.getElementById("app").innerHTML = view();
-  homeFlightMount();
   droneMount();
   if (mount) mount();
 })();
