@@ -88,8 +88,12 @@
   const themeBtn = document.querySelector(".theme-toggle");
   const SUN = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg>';
   const MOON = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/></svg>';
-  const isDark = () => (document.documentElement.dataset.theme || (matchMedia("(prefers-color-scheme: dark)").matches ? "dark" : "light")) === "dark";
-  const paintThemeBtn = () => { themeBtn.innerHTML = isDark() ? SUN : MOON; };
+  const isDark = () => document.documentElement.dataset.theme === "dark";
+  const paintThemeBtn = () => {
+    const dark = isDark();
+    themeBtn.innerHTML = dark ? SUN : MOON;
+    themeBtn.setAttribute("aria-label", dark ? "Switch to light mode" : "Switch to dark mode");
+  };
   themeBtn.addEventListener("click", () => {
     const next = isDark() ? "light" : "dark";
     document.documentElement.dataset.theme = next;
@@ -104,15 +108,19 @@
 
   function dronelab() {
     return pageHero("Drone Lab", "Drone Electronics Lab", "Department of Electronics Engineering, IIT (ISM) Dhanbad") + `
-    <section class="section"><div class="container">
-      <div class="card"><div class="dl-intro"><img src="${esc(img("assets/images/dronelab/lab-logo.png"))}" alt="Drone Electronics Lab logo"><p style="margin:0">${esc(L.intro)}</p></div>
-        <div class="kv kv3">${L.facts.map(([k, v]) => `<div><span>${esc(k)}</span><b>${esc(v)}</b></div>`).join("")}</div></div>
-      <div class="dl-stats">${L.stats.map(([n, l]) => `<div class="card"><b>${esc(n)}</b><span>${esc(l)}</span></div>`).join("")}</div>
-      <div class="slideshow" style="margin-top:24px" aria-roledescription="carousel">
-        ${L.slides.map((p, i) => `<figure class="slide${i ? "" : " active"}"><img src="${esc(img(p.image))}" alt="${esc(p.caption)}" ${i ? 'loading="lazy"' : ""}><figcaption>${esc(p.caption)}</figcaption></figure>`).join("")}
-        <button class="ss-nav ss-prev" aria-label="Previous photo">&#8249;</button>
-        <button class="ss-nav ss-next" aria-label="Next photo">&#8250;</button>
+    <section class="section dl-home"><div class="container">
+      <div class="dl-overview">
+        <div class="card">
+          <div class="dl-intro"><img src="${esc(img("assets/images/dronelab/lab-logo.png"))}" alt="Drone Electronics Lab logo"><p>${esc(L.intro)}</p></div>
+          <div class="kv kv3">${L.facts.map(([k, v]) => `<div><span>${esc(k)}</span><b>${esc(v)}</b></div>`).join("")}</div>
+        </div>
+        <div class="slideshow" aria-roledescription="carousel">
+          ${L.slides.map((p, i) => `<figure class="slide${i ? "" : " active"}"><img src="${esc(img(p.image))}" alt="${esc(p.caption)}" ${i ? 'loading="lazy"' : ""}><figcaption>${esc(p.caption)}</figcaption></figure>`).join("")}
+          <button class="ss-nav ss-prev" aria-label="Previous photo">&#8249;</button>
+          <button class="ss-nav ss-next" aria-label="Next photo">&#8250;</button>
+        </div>
       </div>
+      <div class="dl-stats">${L.stats.map(([n, l]) => `<div class="card"><b>${esc(n)}</b><span>${esc(l)}</span></div>`).join("")}</div>
     </div></section>
     <section class="section alt"><div class="container">
       <div class="grid grid-2">
@@ -251,19 +259,19 @@
   /* ---------- footer ---------- */
   document.getElementById("footer").innerHTML = `
     <div class="container">
-      <div class="footer-grid" style="display:flex;justify-content:space-between;align-items:flex-start;flex-wrap:wrap;gap:32px;">
-        <div style="flex:1;min-width:280px;"><h4>Prof. Ravi Kumar Gangwar</h4><p style="margin:0;line-height:1.6;">Professor<br>PI, RF & Microwave Research Group<br>and<br>PI, Drone Electronics Lab<br>Department of Electronics Engineering<br>Indian Institute of Technology (Indian School of Mines) Dhanbad<br>Dhanbad - 826004, Jharkhand, India</p></div>
-        <div style="min-width:200px;"><h4>Quick Links</h4><ul style="list-style:none;padding:0;margin:0;border:none;">
-          <li style="margin-bottom:5px;border:none;"><a href="index.html">Home</a></li>
-          <li style="margin-bottom:5px;border:none;"><a href="uav.html">UAV Systems</a></li>
-          <li style="margin-bottom:5px;border:none;"><a href="bootcamps.html">Bootcamps & Workshop</a></li>
-          <li style="margin-bottom:5px;border:none;"><a href="fleet.html">Fleet & Facilities</a></li>
-          <li style="margin-bottom:5px;border:none;"><a href="team.html">Project Team</a></li>
-          <li style="margin-bottom:5px;border:none;"><a href="contact.html">Contact</a></li>
-          <li style="margin-bottom:5px;border:none;"><a href="https://digitalaijaz.github.io/Ravi" target="_blank" rel="noopener">Research Website</a></li>
+      <div class="footer-grid">
+        <div><h4>Prof. Ravi Kumar Gangwar</h4><p>Professor<br>PI, RF & Microwave Research Group<br>and<br>PI, Drone Electronics Lab<br>Department of Electronics Engineering<br>Indian Institute of Technology (Indian School of Mines) Dhanbad<br>Dhanbad - 826004, Jharkhand, India</p></div>
+        <div><h4>Quick Links</h4><ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="uav.html">UAV Systems</a></li>
+          <li><a href="bootcamps.html">Bootcamps & Workshop</a></li>
+          <li><a href="fleet.html">Fleet & Facilities</a></li>
+          <li><a href="team.html">Project Team</a></li>
+          <li><a href="contact.html">Contact</a></li>
+          <li><a href="https://digitalaijaz.github.io/Ravi" target="_blank" rel="noopener">Research Website</a></li>
         </ul></div>
       </div>
-      <div class="footer-bottom"><span class="fb-copy">&copy; <a href="https://www.linkedin.com/in/ravi-kumar-gangwar-47b9aa5/" target="_blank" rel="noopener">Prof. Ravi Kumar Gangwar</a> (${new Date().getFullYear()})</span><span class="fb-lab">Drone Electronics Lab</span><span class="fb-credit" style="color:#f4c2c2">Created by <a href="https://www.linkedin.com/in/eraijaz/" target="_blank" rel="noopener" style="color:#f4c2c2">Dr. Mohd Aijaz Siddiqui</a></span></div>
+      <div class="footer-bottom"><span class="fb-copy">&copy; <a href="https://www.linkedin.com/in/ravi-kumar-gangwar-47b9aa5/" target="_blank" rel="noopener">Prof. Ravi Kumar Gangwar</a> (${new Date().getFullYear()})</span><span class="fb-lab">Drone Electronics Lab</span><span class="fb-credit">Created by <a href="https://www.linkedin.com/in/eraijaz/" target="_blank" rel="noopener">Dr. Mohd Aijaz Siddiqui</a></span></div>
     </div>`;
 
   /* ---------- lightbox ---------- */
