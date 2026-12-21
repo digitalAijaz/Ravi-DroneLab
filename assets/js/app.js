@@ -60,11 +60,43 @@
       <div>
         <h1>${esc(title)}</h1>
         ${sub ? `<p>${esc(sub)}</p>` : ""}
+        ${flight ? '<button class="btn btn-outline hero-drone-play" type="button" hidden>Play drone animation</button>' : ""}
       </div>
       ${flight ? `<div class="hero-drone hero-drone--${flight}" aria-hidden="true">
         <img src="assets/images/dronelab/hero-quadcopter.webp" width="920" height="460" alt="">
       </div>` : ""}
     </div></section>`;
+
+  function droneMount() {
+    const stage = document.querySelector(".hero-drone");
+    if (!stage) return;
+    const drone = stage.querySelector("img");
+    if (!drone.animate) return;
+
+    const button = document.querySelector(".hero-drone-play");
+    const reduceMotion = matchMedia("(prefers-reduced-motion: reduce)");
+    const pass = stage.classList.contains("hero-drone--pass");
+    const rest = "var(--drone-rest)";
+    const poses = pass
+      ? ["translate(-22%, 14%) rotate(-13deg) scale(.74)", "translate(13%, -17%) rotate(6deg) scale(1.02)", rest]
+      : [rest, "translate(-8%, -24%) rotate(-8deg)", "translate(8%, -15%) rotate(5deg)", rest];
+    let motion;
+    const play = () => {
+      motion?.cancel();
+      motion = drone.animate(poses.map((transform) => ({ transform })), {
+        duration: pass ? 3600 : 4400,
+        easing: "ease-in-out",
+      });
+    };
+    button.addEventListener("click", play);
+    reduceMotion.addEventListener("change", ({ matches }) => {
+      if (matches) motion?.cancel();
+    });
+    drone.decode().then(() => {
+      button.hidden = false;
+      if (!reduceMotion.matches) play();
+    }).catch(() => {});
+  }
 
   /* ---------- navigation ---------- */
   const NAV = [
@@ -377,5 +409,6 @@
   };
   const [view, mount] = VIEWS[PAGE] || VIEWS.home;
   document.getElementById("app").innerHTML = view();
+  droneMount();
   if (mount) mount();
 })();

@@ -247,6 +247,7 @@ main:focus { outline: none; }
   align-items: center; gap: 24px;
 }
 .hero-drone {
+  --drone-rest: rotate(-3deg);
   position: relative; isolation: isolate; display: grid; place-items: center; justify-self: center;
   width: min(100%, 430px); aspect-ratio: 2.05; pointer-events: none;
 }
@@ -260,21 +261,15 @@ main:focus { outline: none; }
   box-shadow: 0 0 0 14px var(--hero-dots);
 }
 .hero-drone img {
-  width: 80%; height: auto; transform: rotate(-3deg);
+  width: 80%; height: auto; transform: var(--drone-rest);
   filter: drop-shadow(0 14px 15px rgba(10, 45, 77, .24));
 }
-.hero-drone--hover img { animation: drone-hover 4.4s ease-in-out; }
+.hero-drone--pass { --drone-rest: translate(7%, -3%) rotate(-2deg); }
 .hero-drone--pass::after { height: 28%; transform: rotate(-12deg); }
-.hero-drone--pass img { transform: translate(7%, -3%) rotate(-2deg); animation: drone-pass 3.4s ease-out both; }
-@keyframes drone-hover {
-  0%, 100% { transform: translateY(0) rotate(-3deg); }
-  42% { transform: translateY(-12%) rotate(1deg); }
-  72% { transform: translateY(-5%) rotate(-1deg); }
-}
-@keyframes drone-pass {
-  0% { transform: translate(-16%, 11%) rotate(-9deg) scale(.8); }
-  55% { transform: translate(2%, -11%) rotate(2deg) scale(.98); }
-  100% { transform: translate(7%, -3%) rotate(-2deg); }
+.hero-drone-play { margin-top: 16px; color: var(--brand); }
+.hero-drone-play[hidden] { display: none; }
+.hero-drone-play::before {
+  content: ""; border-block: 5px solid transparent; border-left: 8px solid currentColor;
 }
 @media (max-width: 700px) {
   .page-hero--flight .container { grid-template-columns: minmax(0, 1fr); gap: 18px; }
