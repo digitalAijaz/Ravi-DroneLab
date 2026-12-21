@@ -241,6 +241,46 @@ main:focus { outline: none; }
 .page-hero h1 { font-size: clamp(2.15rem, 5vw, 3.65rem); letter-spacing: -.04em; margin-bottom: .18em; }
 .page-hero p { color: var(--ink-2); max-width: 680px; margin: 0; font-size: 1.05rem; }
 
+.page-hero--flight { padding-block: clamp(30px, 4.5vw, 56px); }
+.page-hero--flight .container {
+  display: grid; grid-template-columns: minmax(0, 1.45fr) minmax(0, 1fr);
+  align-items: center; gap: 24px;
+}
+.hero-drone {
+  position: relative; isolation: isolate; display: grid; place-items: center; justify-self: center;
+  width: min(100%, 430px); aspect-ratio: 2.05; pointer-events: none;
+}
+.hero-drone::before {
+  content: ""; position: absolute; z-index: -1; inset: 2% 20%;
+  background: radial-gradient(ellipse, var(--surface) 0%, transparent 70%);
+}
+.hero-drone::after {
+  content: ""; position: absolute; z-index: -1; inset: auto 10% 12%; height: 38%;
+  border: 1px solid var(--hero-dots); border-radius: 50%;
+  box-shadow: 0 0 0 14px var(--hero-dots);
+}
+.hero-drone img {
+  width: 80%; height: auto; transform: rotate(-3deg);
+  filter: drop-shadow(0 14px 15px rgba(10, 45, 77, .24));
+}
+.hero-drone--hover img { animation: drone-hover 4.4s ease-in-out; }
+.hero-drone--pass::after { height: 28%; transform: rotate(-12deg); }
+.hero-drone--pass img { transform: translate(7%, -3%) rotate(-2deg); animation: drone-pass 3.4s ease-out both; }
+@keyframes drone-hover {
+  0%, 100% { transform: translateY(0) rotate(-3deg); }
+  42% { transform: translateY(-12%) rotate(1deg); }
+  72% { transform: translateY(-5%) rotate(-1deg); }
+}
+@keyframes drone-pass {
+  0% { transform: translate(-16%, 11%) rotate(-9deg) scale(.8); }
+  55% { transform: translate(2%, -11%) rotate(2deg) scale(.98); }
+  100% { transform: translate(7%, -3%) rotate(-2deg); }
+}
+@media (max-width: 700px) {
+  .page-hero--flight .container { grid-template-columns: minmax(0, 1fr); gap: 18px; }
+  .hero-drone { width: min(75%, 260px); }
+}
+
 .grid { display: grid; gap: 20px; }
 .grid-2 { grid-template-columns: repeat(2, 1fr); }
 .grid-3 { grid-template-columns: repeat(3, 1fr); }

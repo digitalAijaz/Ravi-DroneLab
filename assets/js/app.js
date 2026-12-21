@@ -55,10 +55,15 @@
     return a.length ? `<div class="person-icons">${a.join("")}</div>` : "";
   };
 
-  const pageHero = (eyebrow, title, sub) => `
-    <section class="page-hero"><div class="container fade-in">
-      <h1>${esc(title)}</h1>
-      ${sub ? `<p>${esc(sub)}</p>` : ""}
+  const pageHero = (title, sub, flight) => `
+    <section class="page-hero${flight ? " page-hero--flight" : ""}"><div class="container fade-in">
+      <div>
+        <h1>${esc(title)}</h1>
+        ${sub ? `<p>${esc(sub)}</p>` : ""}
+      </div>
+      ${flight ? `<div class="hero-drone hero-drone--${flight}" aria-hidden="true">
+        <img src="assets/images/dronelab/hero-quadcopter.webp" width="920" height="460" alt="">
+      </div>` : ""}
     </div></section>`;
 
   /* ---------- navigation ---------- */
@@ -107,7 +112,7 @@
   const box = (title, arr) => `<div class="card"><h3>${title}</h3><ul class="list-clean">${arr.map(row).join("")}</ul></div>`;
 
   function dronelab() {
-    return pageHero("Drone Lab", "Drone Electronics Lab", "Department of Electronics Engineering, IIT (ISM) Dhanbad") + `
+    return pageHero("Drone Electronics Lab", "Department of Electronics Engineering, IIT (ISM) Dhanbad", "hover") + `
     <section class="section dl-home"><div class="container">
       <div class="dl-overview">
         <div class="card">
@@ -149,7 +154,7 @@
       ["Former Project Staff", L.team.former, "Project Staff", "past"],
     ];
     sections.forEach((sec) => { sec[1] = sec[1].map((m) => (L.team.photos[m.name] ? { ...m, image: L.team.photos[m.name] } : m)); });
-    return pageHero("Drone Lab", "Project Team", "The team of the Drone Electronics Lab.") + `
+    return pageHero("Project Team", "The team of the Drone Electronics Lab.") + `
     <section class="section"><div class="container">
       ${sections.filter((x) => x[1].length).map(([title, arr, role, tone]) => `<div class="grp grp-${tone}">
         <div class="group-title"><h3>${title}</h3><span class="badge">${arr.length}</span></div>
@@ -158,7 +163,7 @@
   }
 
   function bootcamps() {
-    return pageHero("Drone Lab", "Drone Bootcamps & Workshop", "Theoretical and practical training on all aspects of drone designing, assembling and flying, for students and armed forces across India.") + `
+    return pageHero("Drone Bootcamps & Workshop", "Theoretical and practical training on all aspects of drone designing, assembling and flying, for students and armed forces across India.") + `
     <section class="section"><div class="container">
       <div class="dl-stats" style="margin-top:0">${L.stats.slice(0, 3).map(([n, l]) => `<div class="card"><b>${esc(n)}</b><span>${esc(l)}</span></div>`).join("")}</div>
       <div class="group-title" style="margin-top:32px"><h3>Major topics covered</h3></div>
@@ -192,7 +197,7 @@
   }
 
   function fleet() {
-    return pageHero("Drone Lab", "Drone Fleet & Facilities", "Drones and equipment of the Drone Electronics Lab.") + `
+    return pageHero("Drone Fleet & Facilities", "Drones and equipment of the Drone Electronics Lab.") + `
     <section class="section"><div class="container">
       <div class="group-title"><h3>Drone fleet</h3><span class="badge">${L.fleet.length}</span></div>
       <div class="grid grid-3">
@@ -212,7 +217,7 @@
   }
 
   function uav() {
-    return pageHero("Drone Lab", "UAV Systems", U.intro) + `
+    return pageHero("UAV Systems", U.intro, "pass") + `
     <section class="section"><div class="container"><div class="grid grid-2">
       ${U.projects.map((p) => `<article class="card uav-card">
         <h3>${esc(p.title)}${p.status ? ` <span class="badge warn dot" style="margin-left:6px;vertical-align:middle">${esc(p.status)}</span>` : ""}</h3>
@@ -271,7 +276,7 @@
           <li><a href="https://digitalaijaz.github.io/Ravi" target="_blank" rel="noopener">Research Website</a></li>
         </ul></div>
       </div>
-      <div class="footer-bottom"><span class="fb-copy">&copy; <a href="https://www.linkedin.com/in/ravi-kumar-gangwar-47b9aa5/" target="_blank" rel="noopener">Prof. Ravi Kumar Gangwar</a> (${new Date().getFullYear()})</span><span class="fb-lab">Drone Electronics Lab</span><span class="fb-credit">Created by <a href="https://www.linkedin.com/in/eraijaz/" target="_blank" rel="noopener">Dr. Mohd Aijaz Siddiqui</a></span></div>
+      <div class="footer-bottom"><span class="fb-copy">&copy; <a href="https://www.linkedin.com/in/ravi-kumar-gangwar-47b9aa5/" target="_blank" rel="noopener">Prof. Ravi Kumar Gangwar</a> (${new Date().getFullYear()})</span><span class="fb-lab">Drone Electronics Lab, IIT (ISM) Dhanbad</span><span class="fb-credit">Created by <a href="https://www.linkedin.com/in/eraijaz/" target="_blank" rel="noopener">Dr. Mohd Aijaz Siddiqui</a></span></div>
     </div>`;
 
   /* ---------- lightbox ---------- */
@@ -323,7 +328,7 @@
     const phone = '<svg class="contact-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>';
     const mail = '<svg class="contact-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>';
     const pin = '<svg class="contact-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>';
-    return pageHero("Contact", "Contact Us", "Get in touch with the Drone Electronics Laboratory team at IIT (ISM) Dhanbad.") + `
+    return pageHero("Contact Us", "Get in touch with the Drone Electronics Laboratory team at IIT (ISM) Dhanbad.") + `
     <section class="section"><div class="container">
       <div class="grid grid-2">
         <div class="card contact-card">
