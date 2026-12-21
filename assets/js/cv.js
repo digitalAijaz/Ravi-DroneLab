@@ -38,35 +38,41 @@
       return `<li><span class="main">${t(main)}</span>${side ? `<span class="side">${t(side)}</span>` : ""}</li>`;
     }).join("")}</ul>`;
   }
-  const chips = (s) => `<div class="cv-chips">${String(s).split(/,(?![^()]*\))/).map((x) => x.trim()).filter(Boolean).map((x) => `<span>${t(x)}</span>`).join("")}</div>`;
-  const sec = (title, val, body) => (String(val || "").trim() ? `<section class="cv-sec"><h2>${title}</h2>${body(val)}</section>` : "");
+  const topics = (s) => `<ul class="cv-topics">${String(s).split(/,(?![^()]*\))/).map((x) => x.trim()).filter(Boolean).map((x) => `<li>${t(x)}</li>`).join("")}</ul>`;
+  const sec = (title, val, body) => (String(val || "").trim() ? `<section class="cv-sec"><h2>${esc(title)}</h2>${body(val)}</section>` : "");
 
   function render(d) {
     const contact = [["Email", d.email], ["ORCID", d.orcid], ["Scholar", d.scholar], ["LinkedIn", d.linkedin]]
-      .filter(([, v]) => v).map(([k, v]) => `<span><b>${k}</b>${link(v)}</span>`).join("");
+      .filter(([, v]) => v).map(([k, v]) => `<dt>${k}</dt><dd>${link(v)}</dd>`).join("");
     const photo = d.photo
       ? `<img class="cv-photo" src="${esc(d.photo)}" alt="Photo of ${esc(d.name)}">`
       : `<div class="cv-photo">Passport<br>photo<br>35 x 45 mm</div>`;
+    const sidebar = sec("Contact", contact, (v) => `<dl class="cv-contact">${v}</dl>`)
+      + sec("Research interests", d.interests, topics)
+      + sec("Technical skills", d.skills, topics);
     return `
       <header class="cv-head">
+        ${photo}
         <div class="cv-head-text">
           <h1 class="cv-name">${t(d.name)}</h1>
           <p class="cv-role">${t(d.role)}</p>
           <p class="cv-org">${d.current_position ? t(d.current_position) : DEPT}</p>
-          <div class="cv-contact">${contact}</div>
         </div>
-        ${photo}
       </header>
-      ${sec("Profile", d.summary, (v) => `<p>${t(v)}</p>`)}
-      ${sec("Research interests", d.interests, chips)}
-      ${sec("Thesis", d.thesis, rows)}
-      ${sec("Education", d.education, rows)}
-      ${sec("Experience", d.experience, rows)}
-      ${(d.extra || []).map(([title, val]) => sec(title, val, rows)).join("")}
-      ${sec("Technical skills", d.skills, chips)}
+
+      <div class="cv-body">
+        <div class="cv-main">
+          ${sec("Profile", d.summary, (v) => `<p>${t(v)}</p>`)}
+          ${sec("Experience", d.experience, rows)}
+          ${sec("Education", d.education, rows)}
+          ${sec("Thesis", d.thesis, rows)}
+          ${(d.extra || []).map(([title, val]) => sec(title, val, rows)).join("")}
+        </div>
+        ${sidebar ? `<div class="cv-sidebar">${sidebar}</div>` : ""}
+      </div>
+
       <footer class="cv-foot">
-        <span>Research Group of Prof. Ravi Kumar Gangwar, Department of Electronics Engineering, IIT (ISM) Dhanbad</span>
-        <span>${t(d.name)}</span>
+        Research Group of Prof. Ravi Kumar Gangwar, Department of Electronics Engineering, IIT (ISM) Dhanbad
       </footer>`;
   }
 
