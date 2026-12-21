@@ -324,7 +324,7 @@ window.CV_DATA = {
   pratap: {
     photo: "assets/images/cv-pratap-sing.jpg",
     name: "Pratap Sing",
-    role: "Student, NIDAR Team",
+    role: "MTech Student, NIDAR Team",
     current_position: "Drone Electronics Lab, IIT (ISM) Dhanbad",
     joined: "2026",
     email: "pratapsing2002@gmail.com",
