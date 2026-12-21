@@ -48,7 +48,10 @@
     const a = [];
     if (m.email) a.push(`<a class="pi pi-mail" href="mailto:${esc(m.email)}" title="Email" aria-label="Email ${esc(m.name)}">${ICON.mail}</a>`);
     if (m.linkedin) a.push(`<a class="pi pi-in" href="${esc(m.linkedin)}" target="_blank" rel="noopener" title="LinkedIn" aria-label="LinkedIn profile of ${esc(m.name)}">${ICON.users}</a>`);
-    if (m.cv) a.push(`<a class="pi pi-cv" href="${esc(m.cv)}" title="CV" aria-label="CV of ${esc(m.name)}" aria-haspopup="dialog">${ICON.doc}</a>`);
+    if (m.cv) {
+      const cv = D.cv_revision && m.cv.startsWith("cv.html?") ? `${m.cv}&v=${D.cv_revision}` : m.cv;
+      a.push(`<a class="pi pi-cv" href="${esc(cv)}" title="CV" aria-label="CV of ${esc(m.name)}" aria-haspopup="dialog">${ICON.doc}</a>`);
+    }
     return a.length ? `<div class="person-icons">${a.join("")}</div>` : "";
   };
 
