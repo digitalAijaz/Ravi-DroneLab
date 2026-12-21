@@ -55,44 +55,11 @@
     return a.length ? `<div class="person-icons">${a.join("")}</div>` : "";
   };
 
-  const pageHero = (title, sub, showDrone = false) => `
-    <section class="page-hero${showDrone ? " page-hero--flight" : ""}"><div class="container fade-in">
-      <div>
-        <h1>${esc(title)}</h1>
-        ${sub ? `<p>${esc(sub)}</p>` : ""}
-        ${showDrone ? '<button class="btn btn-outline hero-drone-play" type="button" hidden>Play drone animation</button>' : ""}
-      </div>
-      ${showDrone ? `<div class="hero-drone hero-drone--pass" aria-hidden="true">
-        <img src="assets/images/dronelab/hero-quadcopter.webp" width="920" height="460" alt="">
-      </div>` : ""}
+  const pageHero = (title, sub) => `
+    <section class="page-hero"><div class="container fade-in">
+      <h1>${esc(title)}</h1>
+      ${sub ? `<p>${esc(sub)}</p>` : ""}
     </div></section>`;
-
-  function droneMount() {
-    const stage = document.querySelector(".hero-drone");
-    if (!stage) return;
-    const drone = stage.querySelector("img");
-    if (!drone.animate) return;
-
-    const button = document.querySelector(".hero-drone-play");
-    const reduceMotion = matchMedia("(prefers-reduced-motion: reduce)");
-    const poses = ["translate(-22%, 14%) rotate(-13deg) scale(.74)", "translate(13%, -17%) rotate(6deg) scale(1.02)", "var(--drone-rest)"];
-    let motion;
-    const play = () => {
-      motion?.cancel();
-      motion = drone.animate(poses.map((transform) => ({ transform })), {
-        duration: 3600,
-        easing: "ease-in-out",
-      });
-    };
-    button.addEventListener("click", play);
-    reduceMotion.addEventListener("change", ({ matches }) => {
-      if (matches) motion?.cancel();
-    });
-    drone.decode().then(() => {
-      button.hidden = false;
-      if (!reduceMotion.matches) play();
-    }).catch(() => {});
-  }
 
   /* ---------- navigation ---------- */
   const NAV = [
@@ -245,7 +212,7 @@
   }
 
   function uav() {
-    return pageHero("UAV Systems", U.intro, true) + `
+    return pageHero("UAV Systems", U.intro) + `
     <section class="section"><div class="container"><div class="grid grid-2">
       ${U.projects.map((p) => `<article class="card uav-card">
         <h3>${esc(p.title)}${p.status ? ` <span class="badge warn dot" style="margin-left:6px;vertical-align:middle">${esc(p.status)}</span>` : ""}</h3>
@@ -405,6 +372,5 @@
   };
   const [view, mount] = VIEWS[PAGE] || VIEWS.home;
   document.getElementById("app").innerHTML = view();
-  droneMount();
   if (mount) mount();
 })();
