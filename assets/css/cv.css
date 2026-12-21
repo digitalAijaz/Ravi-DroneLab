@@ -1,20 +1,19 @@
 /* Shared CV layout for non-faculty members. */
 :root {
   color-scheme: light;
-  --ink: #172b33;
-  --muted: #4c626a;
-  --accent: #17665b;
-  --line: #d5e1df;
+  --ink: #142239;
+  --muted: #495a71;
+  --accent: #204cbe;
+  --line: #dce4f0;
   --paper: #fff;
-  --panel: #eff5f3;
+  --panel: #f5f8fd;
   --body: "Inter", system-ui, sans-serif;
-  --display: Georgia, "Times New Roman", serif;
 }
 
 * { box-sizing: border-box; }
 body {
   margin: 0;
-  background: #e5edeb;
+  background: #eaf0f8;
   color: var(--ink);
   font: 400 .9rem/1.6 var(--body);
   overflow-wrap: anywhere;
@@ -24,37 +23,46 @@ body {
   margin: 16px auto 28px;
   background: var(--paper);
   border: 1px solid var(--line);
-  box-shadow: 0 8px 28px #172b3314;
+  border-radius: 20px;
+  overflow: hidden;
+  box-shadow: 0 16px 40px #14223913;
 }
 
 .cv-head {
   display: flex;
   align-items: center;
+  justify-content: space-between;
   gap: clamp(16px, 4vw, 32px);
-  padding: clamp(20px, 5vw, 42px);
-  background: #17353d;
-  border-bottom: 4px solid #72b5a7;
-  color: #fff;
+  padding: clamp(24px, 5vw, 44px);
+  background: linear-gradient(120deg, #fff 30%, #edf3ff);
+  border-top: 4px solid #305fe2;
+  border-bottom: 1px solid var(--line);
 }
-.cv-head-text { min-width: 0; }
+.cv-head-text { order: -1; min-width: 0; }
 .cv-photo {
   flex: none;
-  width: clamp(64px, 13vw, 108px);
-  aspect-ratio: 4 / 5;
+  width: clamp(68px, 15vw, 116px);
+  aspect-ratio: 1;
   display: grid;
   place-items: center;
   object-fit: cover;
-  border: 1px solid #a2cbc4;
-  background: #264950;
+  object-position: center 28%;
+  border: 3px solid #fff;
+  border-radius: 20px;
+  background: #e2ebfc;
+  box-shadow: 0 0 0 1px var(--line), 0 8px 18px #14223916;
   text-align: center;
   font-size: .75rem;
 }
 .cv-name {
-  margin: 0 0 7px;
-  font: 400 clamp(1.65rem, 4.8vw, 3.1rem)/1.08 var(--display);
+  margin: 0 0 10px;
+  font-size: clamp(1.65rem, 4.8vw, 3.05rem);
+  font-weight: 750;
+  line-height: 1.06;
+  letter-spacing: -.045em;
 }
-.cv-role { margin: 0; color: #b3e2d8; font-weight: 650; }
-.cv-org { margin: 4px 0 0; color: #e2eeeb; font-size: .85rem; }
+.cv-role { margin: 0; color: var(--accent); font-weight: 650; }
+.cv-org { margin: 4px 0 0; color: var(--muted); font-size: .85rem; }
 
 .cv-body { display: grid; }
 .cv-body:has(.cv-sidebar) { grid-template-columns: minmax(0, 2fr) minmax(0, 1fr); }
@@ -67,25 +75,44 @@ body {
 }
 .cv-sec + .cv-sec { margin-top: 25px; }
 .cv-sec h2 {
-  margin: 0 0 10px;
-  color: var(--accent);
-  font: 400 1.42rem/1.2 var(--display);
+  margin: 0 0 11px;
+  font-size: 1.12rem;
+  line-height: 1.25;
+  letter-spacing: -.023em;
 }
-.cv-sidebar h2 { font-size: 1.22rem; }
+.cv-sidebar h2 {
+  color: var(--accent);
+  font-size: .76rem;
+  letter-spacing: .075em;
+  text-transform: uppercase;
+}
 .cv-sec p { margin: 0; }
 
-.cv-rows { list-style: none; margin: 0; padding: 0 0 0 14px; border-left: 2px solid var(--line); }
+.cv-rows { list-style: none; margin: 0; padding: 0; }
 .cv-rows li { display: grid; gap: 1px; }
-.cv-rows li + li { margin-top: 10px; }
+.cv-rows li + li { margin-top: 9px; padding-top: 9px; border-top: 1px solid var(--line); }
 .cv-rows .side { color: var(--muted); font-size: .79rem; }
 .cv-contact { margin: 0; font-size: .82rem; }
-.cv-contact dt { font-weight: 650; }
+.cv-contact dt { color: var(--muted); font-size: .74rem; font-weight: 650; }
 .cv-contact dd { margin: 0 0 7px; }
 .cv-contact dd:last-child { margin-bottom: 0; }
 .cv-contact a { color: var(--accent); text-underline-offset: .18em; }
-.cv-topics { margin: 0; padding-left: 1.15em; font-size: .82rem; }
-.cv-topics li + li { margin-top: 3px; }
-.cv-topics li::marker { color: var(--accent); }
+.cv-topics {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+  font-size: .76rem;
+}
+.cv-topics li {
+  max-width: 100%;
+  padding: 3px 8px;
+  border: 1px solid var(--line);
+  border-radius: 6px;
+  background: var(--paper);
+}
 .ph { font-style: italic; }
 
 .cv-foot {
@@ -96,7 +123,8 @@ body {
 }
 
 @media (max-width: 640px) {
-  .cv-page { width: 100%; margin: 0; border: 0; box-shadow: none; }
+  .cv-page { width: 100%; margin: 0; border: 0; border-radius: 0; box-shadow: none; }
+  .cv-head { align-items: flex-start; }
   .cv-body:has(.cv-sidebar) { grid-template-columns: minmax(0, 1fr); }
   .cv-sidebar { border-top: 1px solid var(--line); border-left: 0; }
 }
@@ -104,11 +132,12 @@ body {
 @page { size: A4; margin: 14mm; }
 @media print {
   body { background: #fff; font-size: 10pt; }
-  .cv-page { width: 100%; margin: 0; border: 0; box-shadow: none; }
+  .cv-page { width: 100%; margin: 0; border: 0; border-radius: 0; box-shadow: none; overflow: visible; }
   .cv-head {
     padding: 0 0 14px;
     background: transparent;
     color: var(--ink);
+    border-top: 0;
     border-bottom: 2px solid var(--accent);
     break-inside: avoid;
   }
