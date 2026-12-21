@@ -48,7 +48,7 @@
     const a = [];
     if (m.email) a.push(`<a class="pi pi-mail" href="mailto:${esc(m.email)}" title="Email" aria-label="Email ${esc(m.name)}">${ICON.mail}</a>`);
     if (m.linkedin) a.push(`<a class="pi pi-in" href="${esc(m.linkedin)}" target="_blank" rel="noopener" title="LinkedIn" aria-label="LinkedIn profile of ${esc(m.name)}">${ICON.users}</a>`);
-    if (m.cv) a.push(`<a class="pi pi-cv" href="${esc(m.cv)}" title="CV" aria-label="CV of ${esc(m.name)}">${ICON.doc}</a>`);
+    if (m.cv) a.push(`<a class="pi pi-cv" href="${esc(m.cv)}" title="CV" aria-label="CV of ${esc(m.name)}" aria-haspopup="dialog">${ICON.doc}</a>`);
     return a.length ? `<div class="person-icons">${a.join("")}</div>` : "";
   };
 
@@ -274,6 +274,39 @@
     if (t.matches(".gallery img, .img-pair img, .equip img, .slideshow img, .fleet-img img")) { lb.firstChild.src = t.src; lb.classList.add("open"); }
   });
 
+  function cvMount() {
+    const dialog = document.createElement("dialog");
+    if (!dialog.showModal) return;
+    dialog.className = "cv-viewer";
+    dialog.setAttribute("aria-labelledby", "cv-viewer-title");
+    dialog.innerHTML = `
+      <div class="cvv-bar">
+        <h2 id="cv-viewer-title"></h2>
+        <button class="cvv-close" type="button" autofocus>Close</button>
+      </div>`;
+    document.body.append(dialog);
+
+    const title = dialog.querySelector("h2");
+    dialog.querySelector("button").addEventListener("click", () => dialog.close());
+
+    document.getElementById("app").addEventListener("click", (e) => {
+      const link = e.target.closest("a.pi-cv");
+      if (!link || e.defaultPrevented || e.button !== 0 || e.ctrlKey || e.metaKey || e.shiftKey || e.altKey) return;
+      e.preventDefault();
+
+      title.textContent = link.getAttribute("aria-label");
+      const frame = document.createElement("iframe");
+      frame.title = title.textContent;
+      frame.src = link.href;
+      dialog.append(frame);
+      dialog.addEventListener("close", () => {
+        frame.remove();
+        if (!dialog.open) link.focus({ preventScroll: true });
+      }, { once: true });
+      dialog.showModal();
+    });
+  }
+
   /* ---------- render this page ---------- */
   function contact() {
     const phone = '<svg class="contact-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>';
@@ -324,7 +357,7 @@
   }
   const VIEWS = {
     home: [dronelab, slideshowMount],
-    uav: [uav, uavMount], bootcamps: [bootcamps, bootcampsMount], fleet: [fleet, fleetMount], team: [team], contact: [contact],
+    uav: [uav, uavMount], bootcamps: [bootcamps, bootcampsMount], fleet: [fleet, fleetMount], team: [team, cvMount], contact: [contact],
   };
   const [view, mount] = VIEWS[PAGE] || VIEWS.home;
   document.getElementById("app").innerHTML = view();
