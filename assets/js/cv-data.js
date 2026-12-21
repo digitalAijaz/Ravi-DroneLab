@@ -1,4 +1,4 @@
-/* CV records from the "Details for Website" Google Form. Open as cv.html?id=<key>. */
+/* CV records. Open as cv.html?id=<key>. */
 window.CV_DATA = {
 
   aijaz: {
@@ -336,6 +336,24 @@ window.CV_DATA = {
     education: "M.Tech, VLSI Design, IIT (ISM) Dhanbad | 2027\nB.Tech, Electronics and Communication Engineering, NIT Silchar | 2025",
     experience: "",
     skills: "Verilog HDL, FPGA Implementation, Cadence Virtuoso, Arduino, ESP32, ESP32-C3 Super Mini, Adafruit MLX90632, I2C and UART, BLE",
+  },
+  aditya: {
+    photo: "assets/images/team/aditya-raj.jpg",
+    name: "Aditya Raj",
+    role: "Former Research Intern",
+    current_position: "B.Tech. student, Birla Institute of Technology, Mesra",
+    joined: "2026",
+    email: "adi.raj200401@gmail.com",
+    linkedin: "https://www.linkedin.com/in/adityaraj-bit/",
+    summary: "Aditya studies Electronics and Communication Engineering at BIT Mesra. During his internship at the Drone Electronics Lab, he worked on STM32 firmware, sensor integration, Pixhawk configuration, and UAV testing. His earlier internship focused on data analysis and machine learning.",
+    interests: "Embedded systems, UAV electronics, IoT, AI and machine learning for embedded systems",
+    education: "B.Tech., Electronics and Communication Engineering, BIT Mesra (CGPA 8.30) | 2024 to present",
+    experience: "Research Intern, Drone Electronics Lab, IIT (ISM) Dhanbad | May to July 2026\nAI and Data Analytics Intern, Shell India and Edunet Foundation | July to August 2025",
+    extra: [
+      ["Projects", "STM32-based UAV flight controller with GPS and inertial, pressure, and heading sensors\nWearable gesture controller for a drone using ESP32, ESP-NOW, and MAVLink\nBluetooth air mouse using ESP32 and MPU6050\nEmployee salary prediction app using random forest regression and Streamlit"],
+      ["Certifications", "Python for AI, ML and DL, IIT Kanpur\nResearch Internship, IIT (ISM) Dhanbad\nAI with Data Analytics, Shell India\nIBM Data Fundamentals\nPython Programming, Reliance Foundation\nVerilog Internship, NIELIT"],
+    ],
+    skills: "Python, C, C++, HTML, CSS, STM32, ESP32, ESP8266, Arduino, Raspberry Pi, Pixhawk, ArduPilot, Mission Planner, UART, I2C, SPI, PWM, Bluetooth, MAVLink, ESP-NOW, Scikit-learn, Pandas, NumPy, Matplotlib, Streamlit, GitHub, Arduino IDE, VS Code, Jupyter Notebook",
   },
   reena: {
     photo: "assets/images/cv-reena.jpg",
