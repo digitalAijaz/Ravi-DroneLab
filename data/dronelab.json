@@ -865,28 +865,7 @@
  ],
  "team": {
   "staff": [],
-  "interns": [
-   {
-    "name": "Md. Kaif Nezami",
-    "joined": "2026",
-    "image": "assets/images/cv-kaif.jpg",
-    "role": "Project Intern",
-    "project": "MeitY SwaYaan Project",
-    "email": "mdkaif.ece24@bitsindri.ac.in",
-    "linkedin": "https://www.linkedin.com/in/md-kaif-nezami-029507313",
-    "cv": "cv.html?id=kaif"
-   },
-   {
-    "name": "Vinay Singh",
-    "joined": "2026",
-    "image": "assets/images/cv-vinay.jpg",
-    "role": "Project Intern",
-    "project": "MeitY SwaYaan Project",
-    "email": "vinaysingh45745@gmail.com",
-    "linkedin": "https://www.linkedin.com/in/vinay-singh-4a58a4280/",
-    "cv": "cv.html?id=vinay"
-   }
-  ],
+  "interns": [],
   "nidar_team": [
    {
     "name": "Pratap Sing",
@@ -913,6 +892,26 @@
      "I²C and UART",
      "BLE"
     ]
+   },
+   {
+    "name": "Md. Kaif Nezami",
+    "joined": "2026",
+    "image": "assets/images/cv-kaif.jpg",
+    "role": "Project Intern",
+    "project": "Member, NIDAR Airmouse",
+    "email": "mdkaif.ece24@bitsindri.ac.in",
+    "linkedin": "https://www.linkedin.com/in/md-kaif-nezami-029507313",
+    "cv": "cv.html?id=kaif"
+   },
+   {
+    "name": "Vinay Singh",
+    "joined": "2026",
+    "image": "assets/images/cv-vinay.jpg",
+    "role": "Project Intern",
+    "project": "Member, NIDAR Airmouse",
+    "email": "vinaysingh45745@gmail.com",
+    "linkedin": "https://www.linkedin.com/in/vinay-singh-4a58a4280/",
+    "cv": "cv.html?id=vinay"
    }
   ],
   "past_interns": [
