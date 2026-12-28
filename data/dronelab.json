@@ -912,6 +912,16 @@
     "email": "vinaysingh45745@gmail.com",
     "linkedin": "https://www.linkedin.com/in/vinay-singh-4a58a4280/",
     "cv": "cv.html?id=vinay"
+   },
+   {
+    "name": "Motru Sanjay Vardhan",
+    "joined": "2025",
+    "image": "assets/images/cv-sanjay.jpg",
+    "role": "M.Tech Student",
+    "project": "Member, NIDAR",
+    "email": "sanjaymotru@gmail.com",
+    "linkedin": "https://www.linkedin.com/in/sanjay-vardhan-781702244",
+    "cv": "cv.html?id=sanjay"
    }
   ],
   "past_interns": [
@@ -937,7 +947,8 @@
    "Md. Kaif Nezami": "assets/images/team/kaif.jpg",
    "Vinay Singh": "assets/images/team/vinay.jpg",
    "Pratap Sing": "assets/images/team/pratap-sing.jpg",
-   "Aditya Raj": "assets/images/team/aditya-raj.jpg"
+   "Aditya Raj": "assets/images/team/aditya-raj.jpg",
+   "Motru Sanjay Vardhan": "assets/images/team/sanjay.jpg"
   }
  },
  "faculty": [
